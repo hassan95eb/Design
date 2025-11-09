@@ -184,135 +184,78 @@ const items = [
 </script>
 
 <template>
-  <div
-    dir="rtl"
-    class="min-h-screen bg-linear-to-br from-slate-50 via-blue-50 to-indigo-50 px-4 py-8"
-  >
-    <div class="max-w-7xl mx-auto">
-      <!-- Header -->
-      <div class="mb-8">
-        <h1 class="text-4xl font-bold text-slate-800 mb-2">بخش کارت‌ها</h1>
-        <p class="text-slate-600">مجموعه‌ای از محتوای متنوع و جذاب</p>
-      </div>
-
-      <!-- Cards Grid -->
+  <!-- Keeping RTL direction -->
+  <div dir="rtl" class="px-4 py-8 bg-gray-100 min-h-screen">
+    <div
+      class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-6xl mx-auto"
+    >
       <div
-        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
+        v-for="item in items"
+        :key="item.id"
+        class="bg-white rounded-xl shadow-md overflow-hidden"
       >
-        <div
-          v-for="item in items"
-          :key="item.id"
-          class="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-slate-100"
-        >
-          <!-- Image Section -->
-          <div class="relative overflow-hidden h-48">
-            <img
-              :src="item.image"
-              :alt="item.title"
-              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+        <!-- Dark top bar with camera icon -->
+        <div class="bg-gray-800 p-4 flex justify-end">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-6 w-6 text-white"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"
             />
-            <div
-              class="absolute inset-0 bg-linear-to-t from-black/60 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
-            >
-              <div
-                class="bg-white/90 backdrop-blur-sm rounded-full p-3 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                >
-                  <path
-                    d="M7.05025 1.53553C8.03344 0.552348 9.36692 0 10.7574 0C13.6528 0 16 2.34721 16 5.24264C16 6.63308 15.4477 7.96656 14.4645 8.94975L12.4142 11L11 9.58579L13.0503 7.53553C13.6584 6.92742 14 6.10264 14 5.24264C14 3.45178 12.5482 2 10.7574 2C9.89736 2 9.07258 2.34163 8.46447 2.94975L6.41421 5L5 3.58579L7.05025 1.53553Z"
-                    fill="#334155"
-                  />
-                  <path
-                    d="M7.53553 13.0503L9.58579 11L11 12.4142L8.94975 14.4645C7.96656 15.4477 6.63308 16 5.24264 16C2.34721 16 0 13.6528 0 10.7574C0 9.36693 0.552347 8.03344 1.53553 7.05025L3.58579 5L5 6.41421L2.94975 8.46447C2.34163 9.07258 2 9.89736 2 10.7574C2 12.5482 3.45178 14 5.24264 14C6.10264 14 6.92742 13.6584 7.53553 13.0503Z"
-                    fill="#334155"
-                  />
-                  <path
-                    d="M5.70711 11.7071L11.7071 5.70711L10.2929 4.29289L4.29289 10.2929L5.70711 11.7071Z"
-                    fill="#334155"
-                  />
-                </svg>
-              </div>
-            </div>
-            <div
-              class="absolute top-3 right-3 bg-linear-to-r from-blue-500 to-indigo-600 text-white px-3 py-1 rounded-full text-xs font-semibold shadow-lg"
-            >
-              #{{ item.id }}
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"
+            />
+          </svg>
+        </div>
+
+        <!-- Light blue circle with icon -->
+        <div class="flex justify-center py-6">
+          <div
+            class="bg-blue-100 rounded-full w-24 h-24 flex items-center justify-center"
+          >
+            <div class="bg-white p-3 rounded-lg shadow-sm">
+              <img :src="item.image" alt="" class="w-12 h-12 object-cover" />
             </div>
           </div>
+        </div>
 
-          <!-- Content Section -->
-          <div class="p-5">
-            <h2
-              class="text-xl font-bold text-slate-800 mb-2 line-clamp-1 group-hover:text-blue-600 transition-colors"
+        <!-- Content area -->
+        <div class="px-6 pb-6">
+          <h2 class="text-xl font-bold text-center mb-3">
+            {{ item.title }}
+          </h2>
+
+          <p class="text-gray-600 text-center text-sm mb-6">
+            {{ item.description }}
+          </p>
+
+          <!-- Tags -->
+          <div class="flex flex-wrap justify-center gap-2 mb-6">
+            <span
+              v-for="tag in item.tags"
+              :key="tag"
+              class="text-xs bg-gray-100 text-gray-700 px-3 py-1 rounded-full"
             >
-              {{ item.title }}
-            </h2>
-            <p class="text-slate-600 text-sm mb-4 line-clamp-2 leading-relaxed">
-              {{ item.description }}
-            </p>
+              {{ tag }}
+            </span>
+          </div>
 
-            <!-- Tags -->
-            <div class="flex flex-wrap gap-2 mb-4">
-              <span
-                v-for="tag in item.tags"
-                :key="tag"
-                class="text-xs bg-linear-to-r from-blue-50 to-indigo-50 text-blue-700 px-3 py-1 rounded-full border border-blue-200 hover:bg-blue-100 transition-colors cursor-pointer"
-              >
-                {{ tag }}
-              </span>
-            </div>
-
-            <!-- Footer -->
-            <div
-              class="flex items-center justify-between pt-4 border-t border-slate-100"
-            >
-              <span class="text-xs text-slate-500 flex items-center gap-1">
-                <svg
-                  class="w-4 h-4"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
-                  ></path>
-                </svg>
-                {{ item.date }}
-              </span>
-              <button
-                class="text-blue-600 hover:text-blue-700 text-sm font-medium group-hover:underline"
-              >
-                بیشتر ←
-              </button>
-            </div>
+          <!-- Date -->
+          <div class="text-center text-gray-400 text-xs mb-6">
+            📅 {{ item.date }}
           </div>
         </div>
       </div>
     </div>
   </div>
 </template>
-
-<style scoped>
-.line-clamp-1 {
-  display: -webkit-box;
-  -webkit-line-clamp: 1;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-.line-clamp-2 {
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-</style>
