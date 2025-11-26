@@ -1,4 +1,6 @@
+import DarkWeb from "@/DarkWeb.vue";
 import Design1 from "@/Design1.vue";
+import Design10 from "@/Design10.vue";
 import Design3 from "@/Design3.vue";
 import Design4 from "@/Design4.vue";
 import Design5 from "@/design5.vue";
@@ -19,6 +21,8 @@ const router = createRouter({
     { path: "/5", component: Design7 },
     { path: "/6", component: Design8 },
     { path: "/7", component: Design9 },
+    { path: "/8", component: Design10 },
+    { path: "/9", component: DarkWeb },
   ],
 });
 

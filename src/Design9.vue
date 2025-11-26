@@ -2,38 +2,24 @@
   <!-- Keeping RTL direction -->
   <div
     dir="rtl"
-    class="px-4 py-8 bg-gradient-to-br from-gray-50 to-gray-100 min-h-screen"
+    class="px-4 py-4 bg-[linear-gradient(360deg,#fff_0%,#D0EDF7_100%)] min-h-screen"
   >
     <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">بخش ۱</h2>
 
-    <!-- Group items by category -->
-    <div
-      v-for="(categoryItems, categoryName) in groupedItems"
-      :key="categoryName"
-      class="mb-12"
-    >
-      <!-- Category header -->
-      <h3
-        class="text-2xl font-bold mb-6 text-center"
-        :style="{ color: cardColors[categoryName].textDark }"
-      >
-        {{ getCategoryTitle(categoryName) }}
-      </h3>
-
+    <!-- All items in one section -->
+    <div class="mb-12">
       <div
-        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 max-w-6xl mx-auto overflow-hidden transition-all duration-500 ease-in-out"
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 max-w-6xl mx-auto overflow-hidden transition-all duration-500 ease-in-out"
         :style="{
-          maxHeight: expandedCategories[categoryName]
-            ? 'none'
-            : getCategoryHeight(categoryName) + 'px',
+          maxHeight: expanded ? 'none' : collapsedHeight + 'px',
         }"
       >
         <div
-          v-for="(item, index) in categoryItems"
+          v-for="(item, index) in items"
           :key="item.id"
-          class="relative h-96 perspective-1000 transition-all duration-500 ease-in-out"
+          class="relative h-96 perspective-1000 transition-all duration-500 ease-in-out px-2 py-4"
           :class="{
-            'opacity-0 transform scale-95': !isItemVisible(categoryName, index),
+            'opacity-0 transform scale-95': !isItemVisible(index),
           }"
         >
           <!-- Flip container -->
@@ -42,112 +28,48 @@
           >
             <!-- Front of card -->
             <div
-              class="absolute w-full h-full backface-hidden rounded-2xl overflow-hidden shadow-lg border"
-              :style="{
-                background: `linear-gradient(to bottom, ${
-                  cardColors[item.category].from
-                }, ${cardColors[item.category].to})`,
-                borderColor: cardColors[item.category].border,
-              }"
+              class="absolute w-full h-full backface-hidden rounded-2xl overflow-hidden shadow-lg border border-gray-200 bg-white"
             >
-              <!-- Character image with dotted background -->
-              <div
-                class="relative h-64 flex items-center justify-center overflow-hidden"
-              >
-                <!-- Dotted pattern background -->
-                <div class="absolute inset-0 opacity-10">
-                  <div
-                    class="h-full w-full"
-                    :style="{
-                      backgroundImage: `radial-gradient(circle, ${
-                        cardColors[item.category].dot
-                      } 1px, transparent 1px)`,
-                      backgroundSize: '15px 15px',
-                    }"
-                  ></div>
-                </div>
-
-                <!-- Character image -->
-                <div class="relative z-10">
+              <!-- Content area -->
+              <div class="p-6 h-full flex flex-col">
+                <div class="mx-auto">
                   <img
                     :src="item.image"
                     alt=""
-                    class="w-32 h-32 object-cover rounded-full border-4 border-white shadow-lg"
+                    class="w-32 h-32 object-cover rounded-full border-3 border-white shadow-lg"
                   />
                 </div>
-              </div>
-
-              <!-- Content area -->
-              <div class="p-6">
-                <h2
-                  class="text-xl font-bold text-center mb-2"
-                  :style="{ color: cardColors[item.category].textDark }"
-                >
+                <h2 class="text-2xl font-bold text-center mb-4 text-gray-800">
                   {{ item.title }}
                 </h2>
 
-                <p
-                  class="text-center mb-6"
-                  :style="{ color: cardColors[item.category].textMedium }"
-                >
-                  قل مرحباً لـ {{ item.title }}
-                </p>
-
-                <p
-                  class="text-center text-sm mb-6"
-                  :style="{ color: cardColors[item.category].textLight }"
-                >
-                  {{ item.description }}
-                </p>
+                <div class="grow mb-4">
+                  <p class="text-center text-sm text-gray-500 leading-relaxed">
+                    {{ item.description.slice(0, 50) + "..." }}
+                  </p>
+                </div>
 
                 <!-- Tags -->
-                <div class="flex flex-wrap justify-center gap-2 mb-6">
+                <div class="flex flex-wrap justify-center gap-2 mb-4">
                   <span
                     v-for="tag in item.tags"
                     :key="tag"
-                    class="text-xs px-3 py-1 rounded-full"
-                    :style="{
-                      backgroundColor: cardColors[item.category].tagBg,
-                      color: cardColors[item.category].tagText,
-                    }"
+                    class="text-xs px-3 py-1 rounded-full bg-green-100 text-green-800"
                   >
                     {{ tag }}
                   </span>
                 </div>
 
                 <!-- Date -->
-                <div
-                  class="text-center text-xs mb-6"
-                  :style="{ color: cardColors[item.category].textLight }"
-                >
+                <div class="text-center text-xs mb-4 text-gray-500">
                   📅 {{ item.date }}
-                </div>
-
-                <!-- Action button -->
-                <div class="flex justify-center">
-                  <button
-                    class="text-white font-bold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-md"
-                    :style="{
-                      background: `linear-gradient(to right, ${
-                        cardColors[item.category].buttonFrom
-                      }, ${cardColors[item.category].buttonTo})`,
-                    }"
-                  >
-                    ابدأ الآن
-                  </button>
                 </div>
               </div>
             </div>
 
             <!-- Back of card (Image display) -->
             <div
-              class="absolute w-full h-full backface-hidden rounded-2xl overflow-hidden shadow-lg border rotate-y-180"
-              :style="{
-                background: `linear-gradient(to bottom, ${
-                  cardColors[item.category].from
-                }, ${cardColors[item.category].to})`,
-                borderColor: cardColors[item.category].border,
-              }"
+              class="absolute w-full h-full backface-hidden rounded-2xl overflow-hidden shadow-lg border border-gray-200 bg-white rotate-y-180"
             >
               <!-- Full size image with overlay -->
               <div class="relative w-full h-full">
@@ -190,7 +112,7 @@
                     <button
                       class="bg-white/20 hover:bg-white/30 text-white font-bold py-2 px-6 rounded-full transition-all duration-300 backdrop-blur-sm"
                     >
-                      العودة
+                      دکمه
                     </button>
                   </div>
                 </div>
@@ -200,24 +122,13 @@
         </div>
       </div>
 
-      <!-- Show More button for categories with more than 4 items -->
-      <div v-if="categoryItems.length > 4" class="text-center mt-6">
+      <!-- Show More button -->
+      <div class="text-center mt-1">
         <button
-          @click="toggleShowMore(categoryName)"
-          class="px-6 py-2 rounded-full font-medium transition-all duration-300 transform hover:scale-105"
-          :style="{
-            backgroundColor: expandedCategories[categoryName]
-              ? cardColors[categoryName].buttonFrom
-              : 'transparent',
-            color: expandedCategories[categoryName]
-              ? 'white'
-              : cardColors[categoryName].textDark,
-            border: `2px solid ${cardColors[categoryName].buttonFrom}`,
-          }"
+          @click="toggleShowMore"
+          class="px-6 py-2 rounded-full font-medium transition-all duration-300 transform hover:scale-105 bg-white text-green-600 border-2 border-green-500 hover:bg-green-50"
         >
-          {{
-            expandedCategories[categoryName] ? "مشاهده کمتر" : "مشاهده بیشتر"
-          }}
+          {{ expanded ? "مشاهده کمتر" : "مشاهده بیشتر" }}
         </button>
       </div>
     </div>
@@ -227,74 +138,13 @@
 <script setup>
 import { ref, computed, onMounted } from "vue";
 
-// Define a color palette for each category
-const cardColors = ref({
-  technology: {
-    from: "#e0f2fe",
-    to: "#bae6fd",
-    border: "#7dd3fc",
-    dot: "#0284c7",
-    textDark: "#0c4a6e",
-    textMedium: "#075985",
-    textLight: "#64748b",
-    tagBg: "#bfdbfe",
-    tagText: "#1e40af",
-    buttonFrom: "#3b82f6",
-    buttonTo: "#2563eb",
-  },
-  nature: {
-    from: "#dcfce7",
-    to: "#bbf7d0",
-    border: "#86efac",
-    dot: "#16a34a",
-    textDark: "#14532d",
-    textMedium: "#15803d",
-    textLight: "#64748b",
-    tagBg: "#bbf7d0",
-    tagText: "#166534",
-    buttonFrom: "#22c55e",
-    buttonTo: "#16a34a",
-  },
-  food: {
-    from: "#fed7aa",
-    to: "#fdba74",
-    border: "#fb923c",
-    dot: "#ea580c",
-    textDark: "#431407",
-    textMedium: "#7c2d12",
-    textLight: "#64748b",
-    tagBg: "#ffedd5",
-    tagText: "#9a3412",
-    buttonFrom: "#f97316",
-    buttonTo: "#ea580c",
-  },
-  art: {
-    from: "#f3e8ff",
-    to: "#e9d5ff",
-    border: "#d8b4fe",
-    dot: "#9333ea",
-    textDark: "#4c1d95",
-    textMedium: "#6b21a8",
-    textLight: "#64748b",
-    tagBg: "#ede9fe",
-    tagText: "#5b21b6",
-    buttonFrom: "#a855f7",
-    buttonTo: "#9333ea",
-  },
-});
+// Track if the section is expanded
+const expanded = ref(false);
 
-// Track which categories are expanded
-const expandedCategories = ref({
-  technology: false,
-  nature: false,
-  food: false,
-  art: false,
-});
+// Height when collapsed (4 rows of items)
+const collapsedHeight = ref(0);
 
-// Store category heights for animation
-const categoryHeights = ref({});
-
-// Your items array, now with a 'category' property added to each item
+// Your items array
 const items = ref([
   {
     title: "آیتم ۱",
@@ -304,7 +154,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=1",
     tags: ["برچسب۱", "برچسب۲"],
     date: "۱۴۰۲-۱۰-۱۱",
-    category: "technology",
   },
   {
     title: "آیتم ۲",
@@ -314,7 +163,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=2",
     tags: ["برچسب۳", "برچسب۴"],
     date: "۱۴۰۲-۱۱-۱۲",
-    category: "nature",
   },
   {
     title: "آیتم ۳",
@@ -324,7 +172,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=3",
     tags: ["برچسب۵", "برچسب۶"],
     date: "۱۴۰۲-۱۲-۱۰",
-    category: "food",
   },
   {
     title: "آیتم ۴",
@@ -334,7 +181,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=4",
     tags: ["برچسب۷", "برچسب۸"],
     date: "۱۴۰۳-۰۱-۱۲",
-    category: "art",
   },
   {
     title: "آیتم ۵",
@@ -344,7 +190,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=5",
     tags: ["برچسب۹", "برچسب۱۰"],
     date: "۱۴۰۳-۰۲-۱۱",
-    category: "technology",
   },
   {
     title: "آیتم ۶",
@@ -354,7 +199,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=6",
     tags: ["برچسب۱۱", "برچسب۱۲"],
     date: "۱۴۰۳-۰۳-۱۲",
-    category: "nature",
   },
   {
     title: "آیتم ۷",
@@ -364,7 +208,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=7",
     tags: ["برچسب۱۳", "برچسب۱۴"],
     date: "۱۴۰۳-۰۴-۰۵",
-    category: "art",
   },
   {
     title: "آیتم ۸",
@@ -374,7 +217,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=8",
     tags: ["برچسب۱۵", "برچسب۱۶"],
     date: "۱۴۰۳-۰۴-۲۲",
-    category: "food",
   },
   {
     title: "آیتم ۹",
@@ -384,7 +226,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=9",
     tags: ["برچسب۱۷", "برچسب۱۸"],
     date: "۱۴۰۳-۰۵-۱۰",
-    category: "technology",
   },
   {
     title: "آیتم ۱۰",
@@ -394,7 +235,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=10",
     tags: ["برچسب۱۹", "برچسب۲۰"],
     date: "۱۴۰۳-۰۶-۰۳",
-    category: "nature",
   },
   {
     title: "آیتم ۱۱",
@@ -404,7 +244,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=11",
     tags: ["برچسب۲۱", "برچسب۲۲"],
     date: "۱۴۰۳-۰۶-۲۸",
-    category: "art",
   },
   {
     title: "آیتم ۱۲",
@@ -414,7 +253,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=12",
     tags: ["برچسب۲۳", "برچسب۲۴"],
     date: "۱۴۰۳-۰۷-۱۴",
-    category: "food",
   },
   {
     title: "آیتم ۱۳",
@@ -424,7 +262,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=13",
     tags: ["برچسب۲۵", "برچسب۲۶"],
     date: "۱۴۰۳-۰۸-۰۲",
-    category: "technology",
   },
   {
     title: "آیتم ۱۴",
@@ -434,7 +271,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=14",
     tags: ["برچسب۲۷", "برچسب۲۸"],
     date: "۱۴۰۳-۰۸-۲۱",
-    category: "nature",
   },
   {
     title: "آیتم ۱۵",
@@ -444,7 +280,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=15",
     tags: ["برچسب۲۹", "برچسب۳۰"],
     date: "۱۴۰۳-۰۹-۱۰",
-    category: "art",
   },
   {
     title: "آیتم ۱۶",
@@ -454,7 +289,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=16",
     tags: ["برچسب۳۱", "برچسب۳۲"],
     date: "۱۴۰۳-۱۰-۰۵",
-    category: "food",
   },
   {
     title: "آیتم ۱۷",
@@ -464,7 +298,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=17",
     tags: ["برچسب۳۳", "برچسب۳۴"],
     date: "۱۴۰۳-۱۰-۲۹",
-    category: "technology",
   },
   {
     title: "آیتم ۱۸",
@@ -474,7 +307,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=18",
     tags: ["برچسب۳۵", "برچسب۳۶"],
     date: "۱۴۰۳-۱۱-۱۸",
-    category: "nature",
   },
   {
     title: "آیتم ۱۹",
@@ -484,7 +316,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=19",
     tags: ["برچسب۳۷", "برچسب۳۸"],
     date: "۱۴۰۴-۰۱-۰۷",
-    category: "art",
   },
   {
     title: "آیتم ۲۰",
@@ -494,7 +325,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=20",
     tags: ["برچسب۳۹", "برچسب۴۰"],
     date: "۱۴۰۴-۰۲-۲۰",
-    category: "food",
   },
   // New items 21-40
   {
@@ -505,7 +335,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=21",
     tags: ["برچسب۴۱", "برچسب۴۲"],
     date: "۱۴۰۴-۰۳-۰۵",
-    category: "technology",
   },
   {
     title: "آیتم ۲۲",
@@ -515,7 +344,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=22",
     tags: ["برچسب۴۳", "برچسب۴۴"],
     date: "۱۴۰۴-۰۳-۱۵",
-    category: "nature",
   },
   {
     title: "آیتم ۲۳",
@@ -525,7 +353,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=23",
     tags: ["برچسب۴۵", "برچسب۴۶"],
     date: "۱۴۰۴-۰۳-۲۵",
-    category: "food",
   },
   {
     title: "آیتم ۲۴",
@@ -535,7 +362,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=24",
     tags: ["برچسب۴۷", "برچسب۴۸"],
     date: "۱۴۰۴-۰۴-۰۵",
-    category: "art",
   },
   {
     title: "آیتم ۲۵",
@@ -545,7 +371,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=25",
     tags: ["برچسب۴۹", "برچسب۵۰"],
     date: "۱۴۰۴-۰۴-۱۵",
-    category: "technology",
   },
   {
     title: "آیتم ۲۶",
@@ -555,7 +380,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=26",
     tags: ["برچسب۵۱", "برچسب۵۲"],
     date: "۱۴۰۴-۰۴-۲۵",
-    category: "nature",
   },
   {
     title: "آیتم ۲۷",
@@ -565,7 +389,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=27",
     tags: ["برچسب۵۳", "برچسب۵۴"],
     date: "۱۴۰۴-۰۵-۰۵",
-    category: "food",
   },
   {
     title: "آیتم ۲۸",
@@ -575,7 +398,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=28",
     tags: ["برچسب۵۵", "برچسب۵۶"],
     date: "۱۴۰۴-۰۵-۱۵",
-    category: "art",
   },
   {
     title: "آیتم ۲۹",
@@ -585,7 +407,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=29",
     tags: ["برچسب۵۷", "برچسب۵۸"],
     date: "۱۴۰۴-۰۵-۲۵",
-    category: "technology",
   },
   {
     title: "آیتم ۳۰",
@@ -595,7 +416,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=30",
     tags: ["برچسب۵۹", "برچسب۶۰"],
     date: "۱۴۰۴-۰۶-۰۵",
-    category: "nature",
   },
   {
     title: "آیتم ۳۱",
@@ -605,7 +425,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=31",
     tags: ["برچسب۶۱", "برچسب۶۲"],
     date: "۱۴۰۴-۰۶-۱۵",
-    category: "food",
   },
   {
     title: "آیتم ۳۲",
@@ -615,7 +434,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=32",
     tags: ["برچسب۶۳", "برچسب۶۴"],
     date: "۱۴۰۴-۰۶-۲۵",
-    category: "art",
   },
   {
     title: "آیتم ۳۳",
@@ -625,7 +443,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=33",
     tags: ["برچسب۶۵", "برچسب۶۶"],
     date: "۱۴۰۴-۰۷-۰۵",
-    category: "technology",
   },
   {
     title: "آیتم ۳۴",
@@ -635,7 +452,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=34",
     tags: ["برچسب۶۷", "برچسب۶۸"],
     date: "۱۴۰۴-۰۷-۱۵",
-    category: "nature",
   },
   {
     title: "آیتم ۳۵",
@@ -645,7 +461,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=35",
     tags: ["برچسب۶۹", "برچسب۷۰"],
     date: "۱۴۰۴-۰۷-۲۵",
-    category: "food",
   },
   {
     title: "آیتم ۳۶",
@@ -655,7 +470,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=36",
     tags: ["برچسب۷۱", "برچسب۷۲"],
     date: "۱۴۰۴-۰۸-۰۵",
-    category: "art",
   },
   {
     title: "آیتم ۳۷",
@@ -665,7 +479,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=37",
     tags: ["برچسب۷۳", "برچسب۷۴"],
     date: "۱۴۰۴-۰۸-۱۵",
-    category: "technology",
   },
   {
     title: "آیتم ۳۸",
@@ -675,7 +488,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=38",
     tags: ["برچسب۷۵", "برچسب۷۶"],
     date: "۱۴۰۴-۰۸-۲۵",
-    category: "nature",
   },
   {
     title: "آیتم ۳۹",
@@ -685,7 +497,6 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=39",
     tags: ["برچسب۷۷", "برچسب۷۸"],
     date: "۱۴۰۴-۰۹-۰۵",
-    category: "food",
   },
   {
     title: "آیتم ۴۰",
@@ -695,65 +506,25 @@ const items = ref([
     image: "https://picsum.photos/200/200?random=40",
     tags: ["برچسب۷۹", "برچسب۸۰"],
     date: "۱۴۰۴-۰۹-۱۵",
-    category: "art",
   },
 ]);
 
-// Group items by category
-const groupedItems = computed(() => {
-  const categories = ["technology", "nature", "food", "art"];
-  const result = {};
-
-  // Initialize result with all categories
-  categories.forEach((category) => {
-    result[category] = [];
-  });
-
-  // Group items by category
-  items.value.forEach((item) => {
-    if (result[item.category]) {
-      result[item.category].push(item);
-    }
-  });
-
-  return result;
-});
-
-// Get category title in Persian
-const getCategoryTitle = (category) => {
-  const titles = {
-    technology: "فناوری",
-    nature: "طبیعت",
-    food: "غذا",
-    art: "هنر",
-  };
-  return titles[category] || category;
-};
-
-// Toggle show more/less for a category
-const toggleShowMore = (category) => {
-  expandedCategories.value[category] = !expandedCategories.value[category];
+// Toggle show more/less
+const toggleShowMore = () => {
+  expanded.value = !expanded.value;
 };
 
 // Check if an item should be visible
-const isItemVisible = (category, index) => {
-  return expandedCategories.value[category] || index < 4;
+const isItemVisible = (index) => {
+  return expanded.value || index < 16; // Show 4 rows of 4 items each = 16 items
 };
 
-// Get the height of a category when collapsed (4 items)
-const getCategoryHeight = (category) => {
-  // Each card is h-96 (24rem) which is 384px
-  // Add gap-8 (2rem) which is 32px
-  // For 4 items in a row: 384px + 32px * 3 = 480px
-  return 480;
-};
-
-// Calculate category heights after component is mounted
+// Calculate height after component is mounted
 onMounted(() => {
-  // Initialize category heights
-  Object.keys(groupedItems.value).forEach((category) => {
-    categoryHeights.value[category] = getCategoryHeight(category);
-  });
+  // Each card is h-96 (24rem) which is 384px
+  // Add gap-3 (0.75rem) which is 12px
+  // For 4 rows of 4 items each: (384px + 12px * 3) * 4 = 1680px
+  collapsedHeight.value = 1680;
 });
 </script>
 
