@@ -81,7 +81,7 @@
 
                 <!-- Overlay with information -->
                 <div
-                  class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
+                  class="absolute inset-0 bg-linear-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
                 >
                   <h2 class="text-2xl font-bold text-white mb-2">
                     {{ item.title }}

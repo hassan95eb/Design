@@ -2,7 +2,7 @@
   <!-- Keeping RTL direction -->
   <div
     dir="rtl"
-    class="px-4 py-8 bg-gradient-to-br from-green-50 to-green-100 min-h-screen"
+    class="px-4 py-8 bg-linear-to-br from-green-50 to-green-100 min-h-screen"
   >
     <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">بخش ۱</h2>
 
@@ -46,7 +46,7 @@
             </h2>
 
             <!-- Description -->
-            <p class="text-center text-gray-600 text-sm mb-4 flex-grow">
+            <p class="text-center text-gray-600 text-sm mb-4 grow">
               {{ item.description.substring(0, 100) }}...
             </p>
 

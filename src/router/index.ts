@@ -8,6 +8,7 @@ import Design6 from "@/Design6.vue";
 import Design7 from "@/Design7.vue";
 import Design8 from "@/Design8.vue";
 import Design9 from "@/Design9.vue";
+import Graph from "@/Graph.vue";
 import { createRouter, createWebHistory } from "vue-router";
 
 const router = createRouter({
@@ -23,6 +24,7 @@ const router = createRouter({
     { path: "/7", component: Design9 },
     { path: "/8", component: Design10 },
     { path: "/9", component: DarkWeb },
+    { path: "/graph", component: Graph },
   ],
 });
 
