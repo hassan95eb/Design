@@ -6,7 +6,7 @@
 import { ref, onMounted, onBeforeUnmount } from "vue";
 import Graph from "graphology";
 import Sigma from "sigma";
-import { generateFakeGraphData } from "./fakeGraphData";
+import { generateFakeGraphData } from "./components/fakeGraphData";
 
 const container = ref(null);
 
@@ -22,10 +22,8 @@ onMounted(() => {
     graph.addNode(key, attributes);
   });
 
-  edges.forEach(({ key, source, target, attributes }) => {
-    if (!graph.hasEdge(key)) {
-      graph.addEdge(source, target, attributes);
-    }
+  edges.forEach(({ source, target, attributes }) => {
+    graph.addEdge(source, target, attributes);
   });
 
   sigma = new Sigma(graph, container.value);
