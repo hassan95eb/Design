@@ -14,8 +14,11 @@
     "type-check": "vue-tsc --build"
   },
   "dependencies": {
+    "@antv/g6": "^5.0.50",
     "@tailwindcss/vite": "^4.1.17",
     "graphology": "^0.26.0",
+    "graphology-layout": "^0.6.1",
+    "graphology-layout-forceatlas2": "^0.10.1",
     "pinia": "^3.0.3",
     "sigma": "^3.0.2",
     "tailwindcss": "^4.1.17",

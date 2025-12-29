@@ -1,4 +1,4 @@
-export function generateFakeGraphData(nodeCount = 100) {
+export function generateFakeGraphData(nodeCount = 500) {
   const nodes = [];
   const edges = [];
 
@@ -18,7 +18,6 @@ export function generateFakeGraphData(nodeCount = 100) {
     });
   }
 
-  // ساخت یال‌ها (بدون تکرار)
   let edgeId = 0;
 
   for (let i = 1; i <= nodeCount; i++) {
@@ -42,7 +41,7 @@ export function generateFakeGraphData(nodeCount = 100) {
         source: `node-${i}`,
         target: `node-${target}`,
         attributes: {
-          size: 1,
+          size: 3,
           color: "#94a3b8",
         },
       });

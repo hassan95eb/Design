@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "id": "m1",
+      "label": "هوش مصنوعی",
+      "type": "main"
+    },
+    {
+      "id": "m2",
+      "label": "امنیت سایبری",
+      "type": "main"
+    },
+    {
+      "id": "m1-c1",
+      "label": "یادگیری عمیق",
+      "parentId": "m1",
+      "type": "child"
+    },
+    {
+      "id": "m1-c2",
+      "label": "پردازش زبان طبیعی",
+      "parentId": "m1",
+      "type": "child"
+    },
+    {
+      "id": "m1-c3",
+      "label": "بینایی ماشین",
+      "parentId": "m1",
+      "type": "child"
+    },
+    {
+      "id": "m2-c1",
+      "label": "رمزگذاری",
+      "parentId": "m2",
+      "type": "child"
+    },
+    {
+      "id": "m2-c2",
+      "label": "دیواره‌های آتش",
+      "parentId": "m2",
+      "type": "child"
+    },
+    {
+      "id": "m1-c1-g1",
+      "label": "CNN",
+      "parentId": "m1-c1",
+      "type": "grandchild"
+    },
+    {
+      "id": "m1-c1-g2",
+      "label": "RNN",
+      "parentId": "m1-c1",
+      "type": "grandchild"
+    },
+    {
+      "id": "m1-c2-g1",
+      "label": "BERT",
+      "parentId": "m1-c2",
+      "type": "grandchild"
+    },
+    {
+      "id": "m2-c1-g1",
+      "label": "AES",
+      "parentId": "m2-c1",
+      "type": "grandchild"
+    }
+  ]
+}
