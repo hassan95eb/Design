@@ -1178,5 +1178,5375 @@
     "type": "grandchild",
     "hasChildren": false,
     "level": 2
+  },
+  {
+    "id": "m21",
+    "label": "بخش مهاجرت به ابر",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "برنامه‌ریزی و اجرای مهاجرت سرویس‌ها به زیرساخت ابری",
+      "owner": "طاهری"
+    }
+  },
+  {
+    "id": "c41",
+    "parentId": "m21",
+    "label": "تیم مهاجرت زیرساخت",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g81",
+    "parentId": "c41",
+    "label": "مهاجرت VMها به EC2",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g82",
+    "parentId": "c41",
+    "label": "مهاجرت دیتابیس به RDS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c42",
+    "parentId": "m21",
+    "label": "تیم بهینه‌سازی ابری",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g83",
+    "parentId": "c42",
+    "label": "بهینه‌سازی هزینه‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g84",
+    "parentId": "c42",
+    "label": "بهینه‌سازی عملکرد",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m22",
+    "label": "بخش اتوماسیون و اسکریپت‌نویسی",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "اتوماسیون فرآیندهای تکرارشونده با اسکریپت",
+      "owner": "عارفی"
+    }
+  },
+  {
+    "id": "c43",
+    "parentId": "m22",
+    "label": "تیم اسکریپت‌نویسی پایتون",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g85",
+    "parentId": "c43",
+    "label": "اسکریپت‌های مدیریت فایل",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g86",
+    "parentId": "c43",
+    "label": "اسکریپت‌های وب اسکرپینگ",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c44",
+    "parentId": "m22",
+    "label": "تیم اسکریپت‌نویسی شل",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g87",
+    "parentId": "c44",
+    "label": "اسکریپت‌های بکاپ‌گیری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g88",
+    "parentId": "c44",
+    "label": "اسکریپت‌های استقرار",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m23",
+    "label": "بخش پلتفرم‌های داده",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "مدیریت و توسعه پلتفرم‌های ذخیره‌سازی و پردازش داده",
+      "owner": "سادات"
+    }
+  },
+  {
+    "id": "c45",
+    "parentId": "m23",
+    "label": "تیم انبار داده (Data Warehouse)",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g89",
+    "parentId": "c45",
+    "label": "طراحی ETL",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g90",
+    "parentId": "c45",
+    "label": "مدیریت Snowflake",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c46",
+    "parentId": "m23",
+    "label": "تیم دریاچه داده (Data Lake)",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g91",
+    "parentId": "c46",
+    "label": "مدیریت Hadoop",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g92",
+    "parentId": "c46",
+    "label": "مدیریت S3",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m24",
+    "label": "بخش نظارت و مانیتورینگ",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "پایش سلامت و عملکرد تمام سرویس‌های IT",
+      "owner": "میرزایی"
+    }
+  },
+  {
+    "id": "c47",
+    "parentId": "m24",
+    "label": "تیم مانیتورینگ زیرساخت",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g93",
+    "parentId": "c47",
+    "label": "مانیتورینگ با Prometheus",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g94",
+    "parentId": "c47",
+    "label": "هشداردهی با Alertmanager",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c48",
+    "parentId": "m24",
+    "label": "تیم APM",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g95",
+    "parentId": "c48",
+    "label": "مانیتورینگ اپلیکیشن با New Relic",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g96",
+    "parentId": "c48",
+    "label": "مانیتورینگ اپلیکیشن با Datadog",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "gg1",
+    "parentId": "g1",
+    "label": "کتابخانه‌های UI (Material-UI)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg2",
+    "parentId": "g1",
+    "label": "مدیریت حالت (Redux)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg3",
+    "parentId": "g2",
+    "label": "فریمورک Nuxt.js",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg4",
+    "parentId": "g2",
+    "label": "کتابخانه Vuex",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg5",
+    "parentId": "g3",
+    "label": "فریمورک Express.js",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg6",
+    "parentId": "g3",
+    "label": "فریمورک Nest.js",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg7",
+    "parentId": "g4",
+    "label": "فریمورک Django",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg8",
+    "parentId": "g4",
+    "label": "فریمورک Flask",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg9",
+    "parentId": "g7",
+    "label": "مدیریت با Ansible",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg10",
+    "parentId": "g7",
+    "label": "مدیریت با Puppet",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg11",
+    "parentId": "g8",
+    "label": "مدیریت با PowerShell",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg12",
+    "parentId": "g8",
+    "label": "Active Directory",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg13",
+    "parentId": "g9",
+    "label": "پیکربندی Cisco ASA",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg14",
+    "parentId": "g9",
+    "label": "فایروال‌های نرم‌افزاری (pfSense)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg15",
+    "parentId": "g10",
+    "label": "سیستم‌های IDS (Snort)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg16",
+    "parentId": "g10",
+    "label": "سیستم‌های WAF",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg17",
+    "parentId": "g11",
+    "label": "استاندارد TLS/SSL",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg18",
+    "parentId": "g11",
+    "label": "مدیریت کلیدها (HSM)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg19",
+    "parentId": "g12",
+    "label": "مدیریت هویت (IAM)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg20",
+    "parentId": "g12",
+    "label": "احراز هویت چندعاملی (MFA)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg21",
+    "parentId": "g13",
+    "label": "تحلیل با SQL",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg22",
+    "parentId": "g13",
+    "label": "تحلیل با Excel",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg23",
+    "parentId": "g14",
+    "label": "پردازش متن (NLP)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg24",
+    "parentId": "g14",
+    "label": "تحلیل تصویر (Computer Vision)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg25",
+    "parentId": "g15",
+    "label": "الگوریتم‌های طبقه‌بندی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg26",
+    "parentId": "g15",
+    "label": "الگوریتم‌های خوشه‌بندی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg27",
+    "parentId": "g16",
+    "label": "شبکه‌های عصبی کانولوشنی (CNN)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg28",
+    "parentId": "g16",
+    "label": "شبکه‌های عصبی بازگشتی (RNN)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg29",
+    "parentId": "g17",
+    "label": "پشتیبانی از نرم‌افزار CRM",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg30",
+    "parentId": "g17",
+    "label": "پشتیبانی از نرم‌افزار ERP",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg31",
+    "parentId": "g18",
+    "label": "عیب‌یابی سخت‌افزار کامپیوتر",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg32",
+    "parentId": "g18",
+    "label": "نصب و راه‌اندازی پرینتر",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg33",
+    "parentId": "g19",
+    "label": "مدیریت تماس‌ها با VoIP",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg34",
+    "parentId": "g19",
+    "label": "ایجاد تیکت پشتیبانی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg35",
+    "parentId": "g20",
+    "label": "پشتیبانی از طریق چت",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg36",
+    "parentId": "g20",
+    "label": "پشتیبانی از طریق تیکت",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg37",
+    "parentId": "g21",
+    "label": "پروژه‌های تجارت الکترونیک",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg38",
+    "parentId": "g21",
+    "label": "پروژه‌های پورتال سازمانی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg39",
+    "parentId": "g22",
+    "label": "اپلیکیشن‌های اندروید",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg40",
+    "parentId": "g22",
+    "label": "اپلیکیشن‌های iOS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg41",
+    "parentId": "g23",
+    "label": "ارتقاء سرورهای فیزیکی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg42",
+    "parentId": "g23",
+    "label": "مجازی‌سازی سرورها (VMware)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg43",
+    "parentId": "g24",
+    "label": "مهاجرت به AWS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg44",
+    "parentId": "g24",
+    "label": "مهاجرت به Azure",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg45",
+    "parentId": "g25",
+    "label": "تست بار (Load Testing)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg46",
+    "parentId": "g25",
+    "label": "تست استرس (Stress Testing)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg47",
+    "parentId": "g26",
+    "label": "تست قابلیت استفاده (Usability Testing)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg48",
+    "parentId": "g26",
+    "label": "تست دسترسی‌پذیری (Accessibility Testing)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg49",
+    "parentId": "g27",
+    "label": "تست با Jest",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg50",
+    "parentId": "g27",
+    "label": "تست با Pytest",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg51",
+    "parentId": "g28",
+    "label": "تست API",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg52",
+    "parentId": "g28",
+    "label": "تست End-to-End (E2E)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg53",
+    "parentId": "g29",
+    "label": "قراردادهای هوشمند (Smart Contracts)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg54",
+    "parentId": "g29",
+    "label": "پلتفرم‌های غیرمتمرکز (DApps)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg55",
+    "parentId": "g30",
+    "label": "سنسورهای اینترنت اشیاء",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg56",
+    "parentId": "g30",
+    "label": "پلتفرم IoT (Arduino, Raspberry Pi)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg57",
+    "parentId": "g31",
+    "label": "طراحی با Figma",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg58",
+    "parentId": "g31",
+    "label": "طراحی با Adobe XD",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg59",
+    "parentId": "g32",
+    "label": "توسعه با React Native",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg60",
+    "parentId": "g32",
+    "label": "توسعه با Flutter",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg61",
+    "parentId": "g33",
+    "label": "پیکربندی Pipeline",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg62",
+    "parentId": "g33",
+    "label": "مدیریت آرتیفکت‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg63",
+    "parentId": "g34",
+    "label": "استفاده از Git Runners",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg64",
+    "parentId": "g34",
+    "label": "مدیریت متغیرهای محیطی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg65",
+    "parentId": "g35",
+    "label": "نوشتن Dockerfile",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg66",
+    "parentId": "g35",
+    "label": "مدیریت Docker Compose",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg67",
+    "parentId": "g36",
+    "label": "مدیریت Pods",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg68",
+    "parentId": "g36",
+    "label": "مدیریت Services و Ingress",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg69",
+    "parentId": "g37",
+    "label": "طراحی واکنش‌گرا (Responsive)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg70",
+    "parentId": "g37",
+    "label": "طراحی سیستم طراحی (Design System)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg71",
+    "parentId": "g38",
+    "label": "طراحی اپلیکیشن‌های نیتیو",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg72",
+    "parentId": "g38",
+    "label": "طراحی اپلیکیشن‌های هیبریدی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg73",
+    "parentId": "g39",
+    "label": "ایجاد پرسشنامه",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg74",
+    "parentId": "g39",
+    "label": "انجام تست A/B",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg75",
+    "parentId": "g40",
+    "label": "تحلیل با Google Analytics",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg76",
+    "parentId": "g40",
+    "label": "تحلیل با Hotjar",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg77",
+    "parentId": "g41",
+    "label": "بهینه‌سازی کوئری‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg78",
+    "parentId": "g41",
+    "label": "مدیریت ایندکس‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg79",
+    "parentId": "g42",
+    "label": "استفاده از JSONB",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg80",
+    "parentId": "g42",
+    "label": "پارتیشن‌بندی جداول",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg81",
+    "parentId": "g43",
+    "label": "مدیریت Replica Set",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg82",
+    "parentId": "g43",
+    "label": "آگرگیشن پایپ‌لاین",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg83",
+    "parentId": "g44",
+    "label": "استفاده به عنوان کش",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg84",
+    "parentId": "g44",
+    "label": "استفاده به عنوان پیام‌بروکر",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg85",
+    "parentId": "g45",
+    "label": "استفاده از Coroutines",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg86",
+    "parentId": "g45",
+    "label": "معماری MVVM",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg87",
+    "parentId": "g46",
+    "label": "استفاده از کتابخانه Retrofit",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg88",
+    "parentId": "g46",
+    "label": "استفاده از کتابخانه Dagger",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg89",
+    "parentId": "g47",
+    "label": "استفاده از SwiftUI",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg90",
+    "parentId": "g47",
+    "label": "معماری VIPER",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg91",
+    "parentId": "g48",
+    "label": "استفاده از کتابخانه‌های نیتیو",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg92",
+    "parentId": "g48",
+    "label": "پوش اندروید و iOS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg93",
+    "parentId": "g49",
+    "label": "آموزش Word پیشرفته",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg94",
+    "parentId": "g49",
+    "label": "آموزش Excel پیشرفته",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg95",
+    "parentId": "g50",
+    "label": "آموزش AutoCAD",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg96",
+    "parentId": "g50",
+    "label": "آموزش Photoshop",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg97",
+    "parentId": "g51",
+    "label": "آموزش Python مقدماتی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg98",
+    "parentId": "g51",
+    "label": "آموزش JavaScript مقدماتی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg99",
+    "parentId": "g52",
+    "label": "آموزش CCNA",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg100",
+    "parentId": "g52",
+    "label": "آموزش شبکه‌های بی‌سیم",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg101",
+    "parentId": "g53",
+    "label": "تحلیل SWOT رقبا",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg102",
+    "parentId": "g53",
+    "label": "بررسی قیمت‌گذاری رقبا",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg103",
+    "parentId": "g54",
+    "label": "تحلیل گزارش‌های Gartner",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg104",
+    "parentId": "g54",
+    "label": "بررسی فناوری‌های نوظهور",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg105",
+    "parentId": "g55",
+    "label": "تعیین اهداف KPI",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg106",
+    "parentId": "g55",
+    "label": "بودجه‌بندی پروژه‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg107",
+    "parentId": "g56",
+    "label": "نقشه راه فناوری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg108",
+    "parentId": "g56",
+    "label": "مدیریت ریسک فناوری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg109",
+    "parentId": "g57",
+    "label": "مدیریت Microsoft 365",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg110",
+    "parentId": "g57",
+    "label": "مدیریت Google Workspace",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg111",
+    "parentId": "g58",
+    "label": "مدیریت VPN",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg112",
+    "parentId": "g58",
+    "label": "مدیریت Wi-Fi سازمانی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg113",
+    "parentId": "g59",
+    "label": "مدیریت S3",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg114",
+    "parentId": "g59",
+    "label": "مدیریت EC2",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg115",
+    "parentId": "g60",
+    "label": "مدیریت Azure VM",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg116",
+    "parentId": "g60",
+    "label": "مدیریت Azure Blob Storage",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg117",
+    "parentId": "g61",
+    "label": "طراحی مکانیک‌های بازی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg118",
+    "parentId": "g61",
+    "label": "طراحی سطح (Level Design)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg119",
+    "parentId": "g62",
+    "label": "نوشتن سناریو",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg120",
+    "parentId": "g62",
+    "label": "طراحی شخصیت‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg121",
+    "parentId": "g63",
+    "label": "برنامه‌نویسی شیدرها (Shaders)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg122",
+    "parentId": "g63",
+    "label": "برنامه‌نویسی فیزیک بازی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg123",
+    "parentId": "g64",
+    "label": "برنامه‌نویسی با Blueprints",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg124",
+    "parentId": "g64",
+    "label": "بهینه‌سازی عملکرد بازی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg125",
+    "parentId": "g65",
+    "label": "مستندسازی با Swagger",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg126",
+    "parentId": "g65",
+    "label": "نسخه‌بندی API",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg127",
+    "parentId": "g66",
+    "label": "نمودارهای شبکه (Network Diagrams)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg128",
+    "parentId": "g66",
+    "label": "راهنمای نصب و راه‌اندازی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg129",
+    "parentId": "g67",
+    "label": "مقالات فنی (Wiki)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg130",
+    "parentId": "g67",
+    "label": "راهنمای عیب‌یابی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg131",
+    "parentId": "g68",
+    "label": "سوالات متداول (FAQ)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg132",
+    "parentId": "g68",
+    "label": "راهنمای کاربر نهایی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg133",
+    "parentId": "g69",
+    "label": "استفاده از Sass/SCSS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg134",
+    "parentId": "g69",
+    "label": "استفاده از Tailwind CSS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg135",
+    "parentId": "g70",
+    "label": "استفاده از TypeScript",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg136",
+    "parentId": "g70",
+    "label": "استفاده از Webpack",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg137",
+    "parentId": "g71",
+    "label": "استفاده از فریمورک Laravel",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg138",
+    "parentId": "g71",
+    "label": "استفاده از فریمورک Symfony",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg139",
+    "parentId": "g72",
+    "label": "استفاده از فریمورک Ruby on Rails",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg140",
+    "parentId": "g72",
+    "label": "استفاده از فریمورک Sinatra",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg141",
+    "parentId": "g73",
+    "label": "انجام تست‌های امنیتی (SAST)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg142",
+    "parentId": "g73",
+    "label": "انجام تست‌های نفوذ (Penetration Testing)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg143",
+    "parentId": "g74",
+    "label": "تست سازگاری سخت‌افزار",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg144",
+    "parentId": "g74",
+    "label": "تست دوام سخت‌افزار",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg145",
+    "parentId": "g75",
+    "label": "پیاده‌سازی Agile/Scrum",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg146",
+    "parentId": "g75",
+    "label": "پیاده‌سازی DevOps",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg147",
+    "parentId": "g76",
+    "label": "ایجاد پایگاه دانش پشتیبانی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg148",
+    "parentId": "g76",
+    "label": "اتوماسیون پاسخ به تیکت‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg149",
+    "parentId": "g77",
+    "label": "مدیریت چرخه عمر سرور",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg150",
+    "parentId": "g77",
+    "label": "مدیریت دیتاسنتر",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg151",
+    "parentId": "g78",
+    "label": "مدیریت سوئیچ‌های سیسکو",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg152",
+    "parentId": "g78",
+    "label": "مدیریت روترهای میکروتیک",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg153",
+    "parentId": "g79",
+    "label": "مدیریت لایسنس مایکروسافت",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg154",
+    "parentId": "g79",
+    "label": "مدیریت لایسنس اوراکل",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg155",
+    "parentId": "g80",
+    "label": "مدیریت اشتراک SaaS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg156",
+    "parentId": "g80",
+    "label": "مدیریت اشتراک ابری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg157",
+    "parentId": "g81",
+    "label": "استفاده از AWS Snowball",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg158",
+    "parentId": "g81",
+    "label": "مهاجرت با CloudEndure",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg159",
+    "parentId": "g82",
+    "label": "مهاجرت با AWS DMS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg160",
+    "parentId": "g82",
+    "label": "مهاجرت به Aurora",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg161",
+    "parentId": "g83",
+    "label": "استفاده از Reserved Instances",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg162",
+    "parentId": "g83",
+    "label": "استفاده از Spot Instances",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg163",
+    "parentId": "g84",
+    "label": "استفاده از Auto Scaling",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg164",
+    "parentId": "g84",
+    "label": "استفاده از CloudFront (CDN)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg165",
+    "parentId": "g85",
+    "label": "کار با کتابخانه Pandas",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg166",
+    "parentId": "g85",
+    "label": "کار با کتابخانه OS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg167",
+    "parentId": "g86",
+    "label": "کار با کتابخانه BeautifulSoup",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg168",
+    "parentId": "g86",
+    "label": "کار با کتابخانه Scrapy",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg169",
+    "parentId": "g87",
+    "label": "بکاپ‌گیری با Rsync",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg170",
+    "parentId": "g87",
+    "label": "بکاپ‌گیری با Rclone",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg171",
+    "parentId": "g88",
+    "label": "استقرار با Ansible",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg172",
+    "parentId": "g88",
+    "label": "استقرار با Capistrano",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg173",
+    "parentId": "g89",
+    "label": "استفاده از Apache Airflow",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg174",
+    "parentId": "g89",
+    "label": "استفاده از Talend",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg175",
+    "parentId": "g90",
+    "label": "مدیریت کلسترها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg176",
+    "parentId": "g90",
+    "label": "مدیریت کاربران و نقش‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg177",
+    "parentId": "g91",
+    "label": "مدیریت HDFS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg178",
+    "parentId": "g91",
+    "label": "مدیریت YARN",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg179",
+    "parentId": "g92",
+    "label": "مدیریت چرخه عمر داده (Lifecycle Policies)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg180",
+    "parentId": "g92",
+    "label": "مدیریت دسترسی (IAM Policies)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg181",
+    "parentId": "g93",
+    "label": "نوشتن PromQL Queries",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg182",
+    "parentId": "g93",
+    "label": "مدیریت Exporterها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg183",
+    "parentId": "g94",
+    "label": "پیکربندی هشدارها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg184",
+    "parentId": "g94",
+    "label": "مدیریت گروه‌های هشدار",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg185",
+    "parentId": "g95",
+    "label": "مانیتورینگ تراکنش‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg186",
+    "parentId": "g95",
+    "label": "نقشه‌برداری از سرویس‌ها (Service Maps)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg187",
+    "parentId": "g96",
+    "label": "مانیتورینگ لاگ‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg188",
+    "parentId": "g96",
+    "label": "مانیتورینگ متریک‌های سفارشی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "m25",
+    "label": "بخش بلاکچین و وب ۳",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "تحقیق و توسعه در زمینه فناوری‌های دفتر کل توزیع‌شده و وب غیرمتمرکز",
+      "owner": "بهشتی"
+    }
+  },
+  {
+    "id": "c49",
+    "parentId": "m25",
+    "label": "تیم توسعه قراردادهای هوشمند",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g189",
+    "parentId": "c49",
+    "label": "توسعه Solidity",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg189",
+    "parentId": "g189",
+    "label": "الگوهای امنیتی OpenZeppelin",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg190",
+    "parentId": "g189",
+    "label": "تست با Hardhat",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "g190",
+    "parentId": "c49",
+    "label": "توسعه Rust برای Solana",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg191",
+    "parentId": "g190",
+    "label": "برنامه‌نویسی Anchor Framework",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg192",
+    "parentId": "g190",
+    "label": "مدیریت برنامه‌های Solana",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "c50",
+    "parentId": "m25",
+    "label": "تیم توسعه DApps",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g191",
+    "parentId": "c50",
+    "label": "فرانت‌اند وب ۳ (Ethers.js)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg193",
+    "parentId": "g191",
+    "label": "اتصال به MetaMask",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg194",
+    "parentId": "g191",
+    "label": "تعامل با قراردادهای هوشمند",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "g192",
+    "parentId": "c50",
+    "label": "بک‌اند DApps (Node.js)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg195",
+    "parentId": "g192",
+    "label": "گوش دادن به رویدادهای بلاکچین",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg196",
+    "parentId": "g192",
+    "label": "ارسال تراکنش‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "m26",
+    "label": "بخش واقعیت مجازی و افزوده (VR/AR)",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "توسعه تجربیات فراگیر برای آموزش، سرگرمی و صنعت",
+      "owner": "امانی"
+    }
+  },
+  {
+    "id": "c51",
+    "parentId": "m26",
+    "label": "تیم توسعه VR",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g193",
+    "parentId": "c51",
+    "label": "توسعه با Unreal Engine",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg197",
+    "parentId": "g193",
+    "label": "بهینه‌سازی برای Oculus Quest",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg198",
+    "parentId": "g193",
+    "label": "طراحی تعاملات سه‌بعدی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "g194",
+    "parentId": "c51",
+    "label": "توسعه با Unity",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg199",
+    "parentId": "g194",
+    "label": "استفاده از Unity XR Toolkit",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg200",
+    "parentId": "g194",
+    "label": "مدل‌سازی و انیمیشن در VR",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "c52",
+    "parentId": "m26",
+    "label": "تیم توسعه AR",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g195",
+    "parentId": "c52",
+    "label": "توسعه با ARKit (iOS)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg201",
+    "parentId": "g195",
+    "label": "ردیابی تصویر (Image Tracking)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg202",
+    "parentId": "g195",
+    "label": "ردیابی صفحه (Plane Detection)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "g196",
+    "parentId": "c52",
+    "label": "توسعه با ARCore (Android)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg203",
+    "parentId": "g196",
+    "label": "لنگراندازی (Cloud Anchors)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg204",
+    "parentId": "g196",
+    "label": "درک عمق (Depth API)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "m27",
+    "label": "بخش اینترنت اشیاء صنعتی (IIoT)",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "اتصال و هوشمندسازی تجهیزات و فرآیندهای صنعتی",
+      "owner": "صنایعی"
+    }
+  },
+  {
+    "id": "c53",
+    "parentId": "m27",
+    "label": "تیم سنسورها و اکتساب داده",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g197",
+    "parentId": "c53",
+    "label": "سنسورهای دما و فشار",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg205",
+    "parentId": "g197",
+    "label": "کالیبراسیون سنسورها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg206",
+    "parentId": "g197",
+    "label": "پردازش سیگنال آنالوگ",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "g198",
+    "parentId": "c53",
+    "label": "سنسورهای لرزش و صدا",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg207",
+    "parentId": "g198",
+    "label": "تحلیل فرکانسی (FFT)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg208",
+    "parentId": "g198",
+    "label": "تشخیص ناهنجاری‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "c54",
+    "parentId": "m27",
+    "label": "تیم پلتفرم IIoT",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g199",
+    "parentId": "c54",
+    "label": "پلتفرم Siemens MindSphere",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg209",
+    "parentId": "g199",
+    "label": "مدیریت دارایی دیجیتال (Digital Twin)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg210",
+    "parentId": "g199",
+    "label": "تحلیل داده‌های عملیاتی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "g200",
+    "parentId": "c54",
+    "label": "پلتفرم AWS IoT Core",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg211",
+    "parentId": "g200",
+    "label": "مدیریت دستگاه‌ها (Device Shadows)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg212",
+    "parentId": "g200",
+    "label": "قوانین و اقدامات (Rules Engine)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "m28",
+    "label": "بخش بیوانفورماتیک",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "تحلیل داده‌های بیولوژیکی و ژنومی با استفاده از فناوری اطلاعات",
+      "owner": "علوی"
+    }
+  },
+  {
+    "id": "c55",
+    "parentId": "m28",
+    "label": "تیم تحلیل توالی‌یابی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g201",
+    "parentId": "c55",
+    "label": "تحلیل ژنوم (NGS)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg213",
+    "parentId": "g201",
+    "label": "هم‌ترازی توالی‌ها (Sequence Alignment)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg214",
+    "parentId": "g201",
+    "label": "تماس ژنوتیپی (Genotype Calling)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "g202",
+    "parentId": "c55",
+    "label": "تحلیل پروتئومیک",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg215",
+    "parentId": "g202",
+    "label": "شناسایی پپتیدها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg216",
+    "parentId": "g202",
+    "label": "کوانتیفیکاسیون پروتئین",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "c56",
+    "parentId": "m28",
+    "label": "تیم مدل‌سازی ساختاری",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g203",
+    "parentId": "c56",
+    "label": "مدل‌سازی پروتئین‌ها (AlphaFold)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg217",
+    "parentId": "g203",
+    "label": "پیش‌بینی ساختار سوم",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg218",
+    "parentId": "g203",
+    "label": "داکینگ مولکولی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "g204",
+    "parentId": "c56",
+    "label": "شبیه‌سازی دینامیک مولکولی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg219",
+    "parentId": "g204",
+    "label": "شبیه‌سازی با GROMACS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg220",
+    "parentId": "g204",
+    "label": "تحلیل مسیرهای واکنش",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "m29",
+    "label": "بخش امنیت سایبری پیشرفته",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "پاسخ به حملات پیشرفته و تهدیدات روز صفر",
+      "owner": "سپهری"
+    }
+  },
+  {
+    "id": "c57",
+    "parentId": "m29",
+    "label": "تیم تحقیقات تهدید (Threat Intel)",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g205",
+    "parentId": "c57",
+    "label": "تحلیل بدافزار",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg221",
+    "parentId": "g205",
+    "label": "مهندسی معکوس با IDA Pro",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg222",
+    "parentId": "g205",
+    "label": "تحلیل رفتاری در محیط قرنطینه (Sandbox)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "g206",
+    "parentId": "c57",
+    "label": "ردیابی تهدیدات (Threat Hunting)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg223",
+    "parentId": "g206",
+    "label": "جستجوی فعال در لاگ‌ها (SIEM)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg224",
+    "parentId": "g206",
+    "label": "تحلیل رفتار شبکه (NDR)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "c58",
+    "parentId": "m29",
+    "label": "تیم پاسخ به حوادث (IR)",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g207",
+    "parentId": "c58",
+    "label": "مهار و ریشه‌کنی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg225",
+    "parentId": "g207",
+    "label": "ایزوله کردن سیستم‌های آلوده",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg226",
+    "parentId": "g207",
+    "label": "مسدود کردن IOCs",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "g208",
+    "parentId": "c58",
+    "label": "بازیابی و گزارش‌دهی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg227",
+    "parentId": "g208",
+    "label": "بازگرداندن سیستم‌ها از بکاپ",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg228",
+    "parentId": "g208",
+    "label": "نوشتن گزارش تحلیل حادثه",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "m30",
+    "label": "بخش رایانش کوانتومی",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "تحقیق در زمینه الگوریتم‌ها و سخت‌افزارهای کوانتومی",
+      "owner": "کوانتومی"
+    }
+  },
+  {
+    "id": "c59",
+    "parentId": "m30",
+    "label": "تیم الگوریتم‌های کوانتومی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g209",
+    "parentId": "c59",
+    "label": "الگوریتم‌های بهینه‌سازی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg229",
+    "parentId": "g209",
+    "label": "الگوریتم QAOA",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg230",
+    "parentId": "g209",
+    "label": "الگوریتم VQE",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "g210",
+    "parentId": "c59",
+    "label": "الگوریتم‌های یادگیری ماشین کوانتومی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg231",
+    "parentId": "g210",
+    "label": "طبقه‌بندی کوانتومی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg232",
+    "parentId": "g210",
+    "label": "خوشه‌بندی کوانتومی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "c60",
+    "parentId": "m30",
+    "label": "تیم شبیه‌سازی کوانتومی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g211",
+    "parentId": "c60",
+    "label": "شبیه‌سازهای مبتنی بر Qiskit",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg233",
+    "parentId": "g211",
+    "label": "شبیه‌سازی نویز کوانتومی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg234",
+    "parentId": "g211",
+    "label": "بهینه‌سازی مدارهای کوانتومی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "g212",
+    "parentId": "c60",
+    "label": "شبیه‌سازهای مبتنی بر Cirq",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg235",
+    "parentId": "g212",
+    "label": "شبیه‌سازی توپولوژی‌های مختلف",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg236",
+    "parentId": "g212",
+    "label": "تحلیل خطا در مدارها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg237",
+    "parentId": "g81",
+    "label": "مهاجرت با Azure Migrate",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg238",
+    "parentId": "g81",
+    "label": "مهاجرت با Velostrata",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg239",
+    "parentId": "g82",
+    "label": "مهاجرت با Azure Database Migration Service",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg240",
+    "parentId": "g82",
+    "label": "مهاجرت به Azure SQL",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg241",
+    "parentId": "g83",
+    "label": "استفاده از Azure Reservations",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg242",
+    "parentId": "g83",
+    "label": "استفاده از Azure Spot VMs",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg243",
+    "parentId": "g84",
+    "label": "استفاده از Azure Autoscale",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg244",
+    "parentId": "g84",
+    "label": "استفاده از Azure CDN",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg245",
+    "parentId": "g85",
+    "label": "کار با کتابخانه Requests",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg246",
+    "parentId": "g85",
+    "label": "کار با کتابخانه NumPy",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg247",
+    "parentId": "g86",
+    "label": "کار با کتابخانه Selenium",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg248",
+    "parentId": "g86",
+    "label": "کار با کتابخانه Playwright",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg249",
+    "parentId": "g87",
+    "label": "بکاپ‌گیری با Borg",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg250",
+    "parentId": "g87",
+    "label": "بکاپ‌گیری با Restic",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg251",
+    "parentId": "g88",
+    "label": "استقرار با Chef",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg252",
+    "parentId": "g88",
+    "label": "استقرار با Terraform",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg253",
+    "parentId": "g89",
+    "label": "استفاده از Apache Beam",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg254",
+    "parentId": "g89",
+    "label": "استفاده از Informatica",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg255",
+    "parentId": "g90",
+    "label": "مدیریت اشتراک‌گذاری داده",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg256",
+    "parentId": "g90",
+    "label": "مدیریت تسک‌ها (Tasks)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg257",
+    "parentId": "g91",
+    "label": "مدیریت MapReduce",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg258",
+    "parentId": "g91",
+    "label": "مدیریت Apache Spark",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg259",
+    "parentId": "g92",
+    "label": "مدیریت نسخه‌گذاری (Versioning)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg260",
+    "parentId": "g92",
+    "label": "مدیریت Replication",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg261",
+    "parentId": "g93",
+    "label": "استفاده از Grafana",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg262",
+    "parentId": "g93",
+    "label": "استفاده از Alertmanager",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg263",
+    "parentId": "g94",
+    "label": "ارسال هشدار به Slack",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg264",
+    "parentId": "g94",
+    "label": "ارسال هشدار به PagerDuty",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg265",
+    "parentId": "g95",
+    "label": "مانیتورینگ پایگاه داده",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg266",
+    "parentId": "g95",
+    "label": "مانیتورینگ پیام‌بروکرها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg267",
+    "parentId": "g96",
+    "label": "مانیتورینگ کانتینرها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg268",
+    "parentId": "g96",
+    "label": "مانیتورینگ توابع لامبدا",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 3
+  },
+  {
+    "id": "gg269",
+    "parentId": "g189",
+    "label": "توسعه با چارچوب Truffle",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg270",
+    "parentId": "g189",
+    "label": "استفاده از کتابخانه Web3.js",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg271",
+    "parentId": "g190",
+    "label": "توسعه با چارچوب Seaborn",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg272",
+    "parentId": "g190",
+    "label": "استفاده از کتابخانه Solana Web3.js",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg273",
+    "parentId": "g191",
+    "label": "استفاده از کیف پول WalletConnect",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg274",
+    "parentId": "g191",
+    "label": "نمایش موجودی NFT",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg275",
+    "parentId": "g192",
+    "label": "ایجاد ایندکس‌های بلاکچین",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg276",
+    "parentId": "g192",
+    "label": "استفاده از سرویس‌های The Graph",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg277",
+    "parentId": "g193",
+    "label": "بهینه‌سازی برای HTC Vive",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg278",
+    "parentId": "g193",
+    "label": "توسعه برای PlayStation VR",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg279",
+    "parentId": "g194",
+    "label": "توسعه برای Pico Neo",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg280",
+    "parentId": "g194",
+    "label": "استفاده از VRTK",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg281",
+    "parentId": "g195",
+    "label": "ردیابی شیء (Object Tracking)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg282",
+    "parentId": "g195",
+    "label": "تشخیص چهره (Face Tracking)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg283",
+    "parentId": "g196",
+    "label": "ردیابی ابر (Cloud Anchors)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg284",
+    "parentId": "g196",
+    "label": "درک حرکت (Motion Tracking)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg285",
+    "parentId": "g197",
+    "label": "استفاده از سنسورهای PT100",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg286",
+    "parentId": "g197",
+    "label": "استفاده از سنسورهای BMP280",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg287",
+    "parentId": "g198",
+    "label": "استفاده از شتاب‌سنج ADXL345",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg288",
+    "parentId": "g198",
+    "label": "استفاده از میکروفون‌های MEMS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg289",
+    "parentId": "g199",
+    "label": "مدیریت جریان داده (Data Flow)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg290",
+    "parentId": "g199",
+    "label": "ایجاد داشبوردهای صنعتی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg291",
+    "parentId": "g200",
+    "label": "استفاده از AWS IoT Greengrass",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg292",
+    "parentId": "g200",
+    "label": "استفاده از AWS IoT SiteWise",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg293",
+    "parentId": "g201",
+    "label": "استفاده از ابزار BWA",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg294",
+    "parentId": "g201",
+    "label": "استفاده از ابزار GATK",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg295",
+    "parentId": "g202",
+    "label": "استفاده از نرم‌افزار MaxQuant",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg296",
+    "parentId": "g202",
+    "label": "استفاده از نرم‌افزار Perseus",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg297",
+    "parentId": "g203",
+    "label": "استفاده از RoseTTAFold",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg298",
+    "parentId": "g203",
+    "label": "اعتبارسنجی مدل‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg299",
+    "parentId": "g204",
+    "label": "شبیه‌سازی با NAMD",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg300",
+    "parentId": "g204",
+    "label": "تحلیل پایداری ساختار",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg301",
+    "parentId": "g205",
+    "label": "تحلیل بدافزارهای اندرویدی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg302",
+    "parentId": "g205",
+    "label": "تحلیل بدافزارهای ویندوزی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg303",
+    "parentId": "g206",
+    "label": "استفاده از ELK Stack",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg304",
+    "parentId": "g206",
+    "label": "استفاده از Splunk",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg305",
+    "parentId": "g207",
+    "label": "ایجاد قوانین فایروال",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg306",
+    "parentId": "g207",
+    "label": "غیرفعالسازی حساب‌های کاربری به خطر افتاده",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg307",
+    "parentId": "g208",
+    "label": "اصلاح آسیب‌پذیری‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg308",
+    "parentId": "g208",
+    "label": "آموزش کارکنان",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg309",
+    "parentId": "g209",
+    "label": "حل مسئله فروشنده دوره‌گرد (TSP)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg310",
+    "parentId": "g209",
+    "label": "بهینه‌سازی سبد سرمایه‌گذاری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg311",
+    "parentId": "g210",
+    "label": "طبقه‌بندی با SVM کوانتومی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg312",
+    "parentId": "g210",
+    "label": "خوشه‌بندی با k-means کوانتومی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg313",
+    "parentId": "g211",
+    "label": "شبیه‌سازی اثرات نویز گاوسی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg314",
+    "parentId": "g211",
+    "label": "بهینه‌سازی با الگوریتم‌های ژنتیک",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg315",
+    "parentId": "g212",
+    "label": "شبیه‌سازی کامپیوترهای کوانتومی دالغ",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg316",
+    "parentId": "g212",
+    "label": "تصحیح خطای کوانتومی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "m31",
+    "label": "بخش هوش مصنوعی مولد (Generative AI)",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "توسعه و پیاده‌سازی مدل‌های مولد برای تولید محتوای جدید (متنی، تصویری، صوتی)",
+      "owner": "خلاق"
+    }
+  },
+  {
+    "id": "c61",
+    "parentId": "m31",
+    "label": "تیم مدل‌های زبانی بزرگ (LLM)",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g213",
+    "parentId": "c61",
+    "label": "تنظیم دقیق (Fine-tuning) مدل‌ها",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg317",
+    "parentId": "g213",
+    "label": "Fine-tuning با LoRA",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg317a",
+    "parentId": "gg317",
+    "label": "پیاده‌سازی با Hugging Face PEFT",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg317b",
+    "parentId": "gg317",
+    "label": "بهینه‌سازی پارامترهای LoRA",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg318",
+    "parentId": "g213",
+    "label": "Fine-tuning با QLoRA",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg318a",
+    "parentId": "gg318",
+    "label": "کوانتیزاسیون ۴ بیتی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg318b",
+    "parentId": "gg318",
+    "label": "مدیریت حافظه GPU",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "g214",
+    "parentId": "c61",
+    "label": "RAG (Retrieval-Augmented Generation)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg319",
+    "parentId": "g214",
+    "label": "پیاده‌سازی با LangChain",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg319a",
+    "parentId": "gg319",
+    "label": "ایجاد زنجیره‌های (Chains) پیچیده",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg319b",
+    "parentId": "gg319",
+    "label": "مدیریت Agents",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg320",
+    "parentId": "g214",
+    "label": "پیاده‌سازی با LlamaIndex",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg320a",
+    "parentId": "gg320",
+    "label": "ایندکس‌گذاری داده‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg320b",
+    "parentId": "gg320",
+    "label": "پرس‌وجو بر اساس داده‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "c62",
+    "parentId": "m31",
+    "label": "تیم مدل‌های مولد تصویری",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g215",
+    "parentId": "c62",
+    "label": "مدل‌های Diffusion (مانند Stable Diffusion)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg321",
+    "parentId": "g215",
+    "label": "آموزش Dreambooth",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg321a",
+    "parentId": "gg321",
+    "label": "آموزش روی سبک‌های هنری خاص",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg321b",
+    "parentId": "gg321",
+    "label": "آموزش روی اشیاء خاص",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg322",
+    "parentId": "g215",
+    "label": "کنترل‌پذیری با ControlNet",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg322a",
+    "parentId": "gg322",
+    "label": "کنترل با نقشه‌های عمق (Depth Maps)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg322b",
+    "parentId": "gg322",
+    "label": "کنترل با اسکلت‌بندی انسان (Pose)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "g216",
+    "parentId": "c62",
+    "label": "مدل‌های GAN (مانند StyleGAN)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg323",
+    "parentId": "g216",
+    "label": "تولید چهره‌های واقعی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg323a",
+    "parentId": "gg323",
+    "label": "تغییر سن و جنسیت در تصاویر",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg323b",
+    "parentId": "gg323",
+    "label": "ترکیب ویژگی‌های دو چهره",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg324",
+    "parentId": "g216",
+    "label": "تبدیل سبک تصاویر",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg324a",
+    "parentId": "gg324",
+    "label": "تبدیل نقاشی به عکس واقعی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg324b",
+    "parentId": "gg324",
+    "label": "اعمال سبک هنرمندان معروف",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "m32",
+    "label": "بخش رایانش عصبی (Neuromorphic)",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "تحقیق و توسعه سخت‌افزار و نرم‌افزارهای الهام گرفته از ساختار مغز",
+      "owner": "عصبی"
+    }
+  },
+  {
+    "id": "c63",
+    "parentId": "m32",
+    "label": "تیم سخت‌افزار عصبی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g217",
+    "parentId": "c63",
+    "label": "تراشه‌های Loihi (Intel)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg325",
+    "parentId": "g217",
+    "label": "برنامه‌نویسی با NxSDK",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg325a",
+    "parentId": "gg325",
+    "label": "مدل‌سازی شبکه‌های SNN",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg325b",
+    "parentId": "gg325",
+    "label": "شبیه‌سازی یادگیری با قانون STDP",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg326",
+    "parentId": "g217",
+    "label": "شبیه‌سازی دروازه‌های عصبی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg326a",
+    "parentId": "gg326",
+    "label": "طراحی توپولوژی‌های شبکه",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg326b",
+    "parentId": "gg326",
+    "label": "تحلیل مصرف توان",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "g218",
+    "parentId": "c63",
+    "label": "تراشه‌های TrueNorth (IBM)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg327",
+    "parentId": "g218",
+    "label": "برنامه‌نویسی با Corelet",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg327a",
+    "parentId": "gg327",
+    "label": "توسعه الگوریتم‌های بینایی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg327b",
+    "parentId": "gg327",
+    "label": "پردازش سیگنال‌های صوتی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg328",
+    "parentId": "g218",
+    "label": "یکپارچه‌سازی با رباتیک",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg328a",
+    "parentId": "gg328",
+    "label": "کنترل بازوهای رباتیک",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg328b",
+    "parentId": "gg328",
+    "label": "پردازش داده‌های حسی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "c64",
+    "parentId": "m32",
+    "label": "تیم الگوریتم‌های یادگیری اسپایک (SNN)",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g219",
+    "parentId": "c64",
+    "label": "شبیه‌سازهای SNN",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg329",
+    "parentId": "g219",
+    "label": "شبیه‌سازی با BindsNET",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg329a",
+    "parentId": "gg329",
+    "label": "پیاده‌سازی مدل‌های MNIST",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg329b",
+    "parentId": "gg329",
+    "label": "تحلیل دینامیک نورونی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg330",
+    "parentId": "g219",
+    "label": "شبیه‌سازی با Norse",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg330a",
+    "parentId": "gg330",
+    "label": "یکپارچه‌سازی با PyTorch",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg330b",
+    "parentId": "gg330",
+    "label": "مقایسه با شبکه‌های ANN",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "g220",
+    "parentId": "c64",
+    "label": "کاربردهای تشخیص الگو",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg331",
+    "parentId": "g220",
+    "label": "تشخیص رویدادهای نادر",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg331a",
+    "parentId": "gg331",
+    "label": "پردازش جریان داده‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg331b",
+    "parentId": "gg331",
+    "label": "کاهش نویز سیگنال",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg332",
+    "parentId": "g220",
+    "label": "یادگیری آنی (Online Learning)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg332a",
+    "parentId": "gg332",
+    "label": "انطباق با تغییرات محیطی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg332b",
+    "parentId": "gg332",
+    "label": "فراموشی و یادگیری مجدد",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "m33",
+    "label": "بخش بیوهکرینگ و افزایش عملکرد انسان",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "استفاده از فناوری برای بهبود و ارتقای توانایی‌های فیزیکی و شناختی انسان",
+      "owner": "افزایشی"
+    }
+  },
+  {
+    "id": "c65",
+    "parentId": "m33",
+    "label": "تیم اینترفیس مغز-کامپیوتر (BCI)",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g221",
+    "parentId": "c65",
+    "label": "BCI غیرتهاجمی (EEG)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg333",
+    "parentId": "g221",
+    "label": "پردازش سیگنال EEG",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg333a",
+    "parentId": "gg333",
+    "label": "حذف آرتیفکت‌های چشمی و عضلانی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg333b",
+    "parentId": "gg333",
+    "label": "استخراج ویژگی‌های فرکانسی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg334",
+    "parentId": "g221",
+    "label": "کنترل پروتز و ربات‌ها",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg334a",
+    "parentId": "gg334",
+    "label": "کنترل بازوهای مکانیکی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg334b",
+    "parentId": "gg334",
+    "label": "ناوبری ویلچر هوشمند",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "g222",
+    "parentId": "c65",
+    "label": "BCI تهاجمی (Implantable)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg335",
+    "parentId": "g222",
+    "label": "الکترودهای میکرو و نانو",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg335a",
+    "parentId": "gg335",
+    "label": "بیوسازگاری و پایداری بلندمدت",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg335b",
+    "parentId": "gg335",
+    "label": "ضبط سیگنال‌های تک-نورونی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg336",
+    "parentId": "g222",
+    "label": "کاربردهای درمانی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg336a",
+    "parentId": "gg336",
+    "label": "بازتوانی بیماران فلج",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg336b",
+    "parentId": "gg336",
+    "label": "درمان صرع و پارکینسون",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "c66",
+    "parentId": "m33",
+    "label": "تیم ارتقای حسی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g223",
+    "parentId": "c66",
+    "label": "گوش‌های الکترونیکی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg337",
+    "parentId": "g223",
+    "label": "فیلتر کردن نویز محیطی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg337a",
+    "parentId": "gg337",
+    "label": "افزایش دامنه شنوایی فرکانسی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg337b",
+    "parentId": "gg337",
+    "label": "ترجمه زبان‌های خارجی به صورت زنده",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg338",
+    "parentId": "g223",
+    "label": "ضبط و پخش صدا",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg338a",
+    "parentId": "gg338",
+    "label": "ضبط مکالمات با کیفیت بالا",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg338b",
+    "parentId": "gg338",
+    "label": "پخش موسیقی مستقیم در مغز",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "g224",
+    "parentId": "c66",
+    "label": "چشم‌های الکترونیکی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg339",
+    "parentId": "g224",
+    "label": "بینایی شب و مادون قرمز",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg339a",
+    "parentId": "gg339",
+    "label": "افزایش محدوده دینامیکی بینایی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg339b",
+    "parentId": "gg339",
+    "label": "ترکیب تصاویر از طیف‌های نوری مختلف",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg340",
+    "parentId": "g224",
+    "label": "واسطه‌های تصویری (HUD)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg340a",
+    "parentId": "gg340",
+    "label": "نمایش اطلاعات زنده روی قرنیه",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg340b",
+    "parentId": "gg340",
+    "label": "افزودن لایه‌های اطلاعاتی به واقعیت",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "m34",
+    "label": "بخش محاسبات پست-کوانتومی",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "تحقیق و توسعه الگوریتم‌های رمزنگاری مقاوم در برابر کامپیوترهای کوانتومی",
+      "owner": "آینده"
+    }
+  },
+  {
+    "id": "c67",
+    "parentId": "m34",
+    "label": "تیم الگوریتم‌های رمزنگاری پست-کوانتومی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g225",
+    "parentId": "c67",
+    "label": "رمزنگاری مبتنی بر شبکه",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg341",
+    "parentId": "g225",
+    "label": "الگوریتم Kyber",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg341a",
+    "parentId": "gg341",
+    "label": "پیاده‌سازی و تحلیل عملکرد",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg341b",
+    "parentId": "gg341",
+    "label": "مقایسه با سایر الگوریتم‌های KEM",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg342",
+    "parentId": "g225",
+    "label": "الگوریتم NTRU",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg342a",
+    "parentId": "gg342",
+    "label": "بهینه‌سازی برای سخت‌افزار",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg342b",
+    "parentId": "gg342",
+    "label": "تحلیل امنیتی و حملات ممکن",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "g226",
+    "parentId": "c67",
+    "label": "رمزنگاری مبتنی بر کد",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg343",
+    "parentId": "g226",
+    "label": "الگوریتم Classic McEliece",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg343a",
+    "parentId": "gg343",
+    "label": "مدیریت کلیدهای عمومی بزرگ",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg343b",
+    "parentId": "gg343",
+    "label": "استفاده در کدهای تصحیح خطا",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg344",
+    "parentId": "g226",
+    "label": "الگوریتم BIKE",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg344a",
+    "parentId": "gg344",
+    "label": "پیاده‌سازی با رمزنگاری مبتنی بر رمزگذاری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg344b",
+    "parentId": "gg344",
+    "label": "تحلیل سرعت و کارایی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "c68",
+    "parentId": "m34",
+    "label": "تیم استانداردها و مهاجرت",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g227",
+    "parentId": "c68",
+    "label": "تحلیل استانداردهای NIST PQC",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg345",
+    "parentId": "g227",
+    "label": "بررسی الگوریتم‌های نهایی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg345a",
+    "parentId": "gg345",
+    "label": "مقایسه Kyber و NTRU",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg345b",
+    "parentId": "gg345",
+    "label": "مقایسه Dilithium و Falcon",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg346",
+    "parentId": "g227",
+    "label": "بررسی الگوریتم‌های جایگزین",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg346a",
+    "parentId": "gg346",
+    "label": "تحلیل رمزنگاری چندمتغیره",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg346b",
+    "parentId": "gg346",
+    "label": "تحلیل رمزنگاری مبتنی بر هش",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "g228",
+    "parentId": "c68",
+    "label": "راهبردهای مهاجرت به PQC",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 2
+  },
+  {
+    "id": "gg347",
+    "parentId": "g228",
+    "label": "رمزنگاری ترکیبی (Hybrid)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg347a",
+    "parentId": "gg347",
+    "label": "استفاده همزمان از RSA/ECDHE و PQC",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg347b",
+    "parentId": "gg347",
+    "label": "مدیریت پیچیدگی و سربار عملکردی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg348",
+    "parentId": "g228",
+    "label": "مهاجرت زیرساخت TLS",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg348a",
+    "parentId": "gg348",
+    "label": "به‌روزرسانی وب‌سرورها و کتابخانه‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg348b",
+    "parentId": "gg348",
+    "label": "مدیریت گواهی‌های دیجیتال PQC",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg349",
+    "parentId": "g215",
+    "label": "آموزش Textual Inversion",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg349a",
+    "parentId": "gg349",
+    "label": "ایجاد مفاهیم جدید در مدل",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg349b",
+    "parentId": "gg349",
+    "label": "اشتراک‌گذاری مفاهیم آموزش‌دیده",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg350",
+    "parentId": "g215",
+    "label": "آموزش Hypernetworks",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg350a",
+    "parentId": "gg350",
+    "label": "تولید سریع سبک‌های هنری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg350b",
+    "parentId": "gg350",
+    "label": "ترکیب چندین سبک در یک مدل",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg351",
+    "parentId": "g216",
+    "label": "تولید ویدئو با GANs",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg351a",
+    "parentId": "gg351",
+    "label": "تبدیل تصویر به ویدئو",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg351b",
+    "parentId": "gg351",
+    "label": "تولید ویدئوهای عمیق (Deepfake)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg352",
+    "parentId": "g216",
+    "label": "تولید موسیقی با GANs",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg352a",
+    "parentId": "gg352",
+    "label": "تولید قطعات موسیقی کلاسیک",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg352b",
+    "parentId": "gg352",
+    "label": "تولید موسیقی الکترونیک",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg353",
+    "parentId": "g219",
+    "label": "شبیه‌سازی با SpikingJelly",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg353a",
+    "parentId": "gg353",
+    "label": "یکپارچه‌سازی با PyTorch Lightning",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg353b",
+    "parentId": "gg353",
+    "label": "شبیه‌سازی بر روی تراشه‌های عصبی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg354",
+    "parentId": "g219",
+    "label": "شبیه‌سازی با Brian2",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg354a",
+    "parentId": "gg354",
+    "label": "مدل‌سازی دقیق دینامیک نورونی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg354b",
+    "parentId": "gg354",
+    "label": "شبیه‌سازی شبکه‌های بزرگ‌مقیاس",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg355",
+    "parentId": "g220",
+    "label": "بازیابی اطلاعات با SNNs",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg355a",
+    "parentId": "gg355",
+    "label": "جستجوی معنایی در متون",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg355b",
+    "parentId": "gg355",
+    "label": "یادگیری وابستگی‌های زمانی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg356",
+    "parentId": "g220",
+    "label": "کنترل ربات‌های خودران",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg356a",
+    "parentId": "gg356",
+    "label": "پردازش داده‌های سنسورهای لیدار",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg356b",
+    "parentId": "gg356",
+    "label": "تصمیم‌گیری در محیط‌های پویا",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg357",
+    "parentId": "g221",
+    "label": "تحلیل سیگنال‌های ERP",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg357a",
+    "parentId": "gg357",
+    "label": "شناسایی اجزای P300 و N400",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg357b",
+    "parentId": "gg357",
+    "label": "کاربردها در P300 Speller",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg358",
+    "parentId": "g221",
+    "label": "تحلیل سیگنال‌های SSVEP",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg358a",
+    "parentId": "gg358",
+    "label": "طراحی رابط‌های کاربری مبتنی بر نوسان",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg358b",
+    "parentId": "gg358",
+    "label": "کنترل وسایل الکترونیکی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg359",
+    "parentId": "g222",
+    "label": "الکترودهای Utah Array",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg359a",
+    "parentId": "gg359",
+    "label": "ضبط فعالیت‌های قشر مغز",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg359b",
+    "parentId": "gg359",
+    "label": "رمزگشایی از نیت حرکتی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg360",
+    "parentId": "g222",
+    "label": "الکترودهای Neurogrid",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg360a",
+    "parentId": "gg360",
+    "label": "پوشش وسیع مناطق مغزی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg360b",
+    "parentId": "gg360",
+    "label": "کاهش آسیب بافتی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg361",
+    "parentId": "g223",
+    "label": "کاهش وزن و اندازه",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg361a",
+    "parentId": "gg361",
+    "label": "استفاده از مواد جدید و سبک",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg361b",
+    "parentId": "gg361",
+    "label": "طراحی ارگونومیک",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg362",
+    "parentId": "g223",
+    "label": "افزایش طول عمر باتری",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg362a",
+    "parentId": "gg362",
+    "label": "شارژ بی‌سیم و خورشیدی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg362b",
+    "parentId": "gg362",
+    "label": "مدیریت هوشمند مصرف انرژی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg363",
+    "parentId": "g224",
+    "label": "رزولوشن و دامنه دینامیکی بالا",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg363a",
+    "parentId": "gg363",
+    "label": "مقایسه با چشم انسان و حیوانات",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg363b",
+    "parentId": "gg363",
+    "label": "کاربردهای در نظارت و تصویربرداری پزشکی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg364",
+    "parentId": "g224",
+    "label": "اتصال مستقیم به عصب بینایی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg364a",
+    "parentId": "gg364",
+    "label": "بازگردانی بینایی به نابینایان",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg364b",
+    "parentId": "gg364",
+    "label": "کدگذاری سیگنال‌های بصری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg365",
+    "parentId": "g225",
+    "label": "الگوریتم Saber",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg365a",
+    "parentId": "gg365",
+    "label": "تحلیل مقاومت در برابر حملات جانبی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg365b",
+    "parentId": "gg365",
+    "label": "پیاده‌سازی بر روی سخت‌افزار مقاوم در برابر خطا",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg366",
+    "parentId": "g225",
+    "label": "الگوریتم NTRU Prime",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg366a",
+    "parentId": "gg366",
+    "label": "جلوگیری از حملات مبتنی بر ساختار",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg366b",
+    "parentId": "gg366",
+    "label": "استفاده از حلقه‌های چندجمله‌ای امن",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg367",
+    "parentId": "g226",
+    "label": "الگوریتم HQC",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg367a",
+    "parentId": "gg367",
+    "label": "ترکیب رمزنگاری مبتنی بر کد و هش",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg367b",
+    "parentId": "gg367",
+    "label": "تحلیل امنیتی در مدل رمزنگاری ترجیحی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg368",
+    "parentId": "g226",
+    "label": "الگوریتم ROLLO",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg368a",
+    "parentId": "gg368",
+    "label": "استفاده از کدهای رنکینگ",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg368b",
+    "parentId": "gg368",
+    "label": "تحلیل ترافیک رمزنگاری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg369",
+    "parentId": "g227",
+    "label": "الگوریتم‌های امضا دیجیتال",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg369a",
+    "parentId": "gg369",
+    "label": "مقایسه Dilithium و CRYSTALS-DILITHIUM",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg369b",
+    "parentId": "gg369",
+    "label": "تحلیل اندازه امضا و سرعت تایید",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg370",
+    "parentId": "g227",
+    "label": "الگوریتم‌های تبادل کلید",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg370a",
+    "parentId": "gg370",
+    "label": "مقایسه Kyber و NTRU",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg370b",
+    "parentId": "gg370",
+    "label": "تحلیل اندازه ciphertext و کلید عمومی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg371",
+    "parentId": "g228",
+    "label": "مهاجرت پایگاه داده",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg371a",
+    "parentId": "gg371",
+    "label": "پشتیبانی از رمزنگاری شفاف در حال استراحت (TDE)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg371b",
+    "parentId": "gg371",
+    "label": "مدیریت کلیدهای پایگاه داده PQC",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg372",
+    "parentId": "g228",
+    "label": "مهاجرت برنامه‌های کاربردی قدیمی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg372a",
+    "parentId": "gg372",
+    "label": "استفاده از کتابخانه‌های رمزنگاری پروکسی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg372b",
+    "parentId": "gg372",
+    "label": "بازنویسی ماژول‌های امنیتی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg373",
+    "parentId": "g213",
+    "label": "Fine-tuning با Adapter",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg373a",
+    "parentId": "gg373",
+    "label": "افزودن ماژول‌های کوچک به مدل‌های از پیش آموزش‌دیده",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg373b",
+    "parentId": "gg373",
+    "label": "ترکیب چندین Adapter برای تسک‌های مختلف",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg374",
+    "parentId": "g213",
+    "label": "Fine-tuning با Prefix-Tuning",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg374a",
+    "parentId": "gg374",
+    "label": "آموزش فقط پیشوندها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg374b",
+    "parentId": "gg374",
+    "label": "کاهش چشمگیر هزینه‌های آموزش",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg375",
+    "parentId": "g214",
+    "label": "مدیریت بردارها با Vector Databases",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg375a",
+    "parentId": "gg375",
+    "label": "استفاده از Pinecone",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg375b",
+    "parentId": "gg375",
+    "label": "استفاده از Weaviate",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg376",
+    "parentId": "g214",
+    "label": "بهینه‌سازی بازیابی اطلاعات",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg376a",
+    "parentId": "gg376",
+    "label": "استفاده از جستجوی معنایی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg376b",
+    "parentId": "gg376",
+    "label": "بازنویسی سوالات کاربر",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg377",
+    "parentId": "g217",
+    "label": "شبیه‌سازی یادگیری تقویتی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg377a",
+    "parentId": "gg377",
+    "label": "پیاده‌سازی الگوریتم Q-Learning عصبی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg377b",
+    "parentId": "gg377",
+    "label": "کاربرد در رباتیک موبایل",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg378",
+    "parentId": "g217",
+    "label": "تحلیل مقیاس‌پذیری",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg378a",
+    "parentId": "gg378",
+    "label": "اتصال چندین تراشه Loihi",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg378b",
+    "parentId": "gg378",
+    "label": "مدیریت ترافیک بین تراشه‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg379",
+    "parentId": "g218",
+    "label": "شبیه‌سازی بینایی سیلیکونی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg379a",
+    "parentId": "gg379",
+    "label": "پیاده‌سازی شبکه‌های HMAX",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg379b",
+    "parentId": "gg379",
+    "label": "تشخیص اشیاء در ویدئوهای زنده",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg380",
+    "parentId": "g218",
+    "label": "تحلیل توان مصرفی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg380a",
+    "parentId": "gg380",
+    "label": "مقایسه با پردازنده‌های گرافیکی (GPU)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg380b",
+    "parentId": "gg380",
+    "label": "بهینه‌سازی برای کاربردهای باتری-دار",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg381",
+    "parentId": "g221",
+    "label": "پیش‌بینی حرکات",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg381a",
+    "parentId": "gg381",
+    "label": "پیش‌بینی حرکت دست قبل از وقوع",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg381b",
+    "parentId": "gg381",
+    "label": "کاربرد در ربات‌های تعاملی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg382",
+    "parentId": "g221",
+    "label": "تشخیص حالات ذهنی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg382a",
+    "parentId": "gg382",
+    "label": "تشخیص تمرکز یا خستگی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg382b",
+    "parentId": "gg382",
+    "label": "کاربرد در سیستم‌های آموزشی هوشمند",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg383",
+    "parentId": "g222",
+    "label": "الکترودهای نرم و قابل انعطاف",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg383a",
+    "parentId": "gg383",
+    "label": "کاهش واکنش ایمنی بدن",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg383b",
+    "parentId": "gg383",
+    "label": "هماهنگی بیشتر با بافت مغز",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg384",
+    "parentId": "g222",
+    "label": "بیوسیمولاسیون و بیومیمیکری",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg384a",
+    "parentId": "gg384",
+    "label": "پوشاندن الکترودها با مولکول‌های بیولوژیکی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg384b",
+    "parentId": "gg384",
+    "label": "بهبود اتصال الکتریکی و سیگنال",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg385",
+    "parentId": "g223",
+    "label": "ارتباط مستقیم مغز به مغز",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg385a",
+    "parentId": "gg385",
+    "label": "انتقال افکار ساده بین دو فرد",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg385b",
+    "parentId": "gg385",
+    "label": "ملاحظات اخلاقی و حریم خصوصی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg386",
+    "parentId": "g223",
+    "label": "دانلود و آپلود مستقیم اطلاعات",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg386a",
+    "parentId": "gg386",
+    "label": "یادگیری سریع مهارت‌های جدید",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg386b",
+    "parentId": "gg386",
+    "label": "ذخیره و بازیابی خاطرات",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg387",
+    "parentId": "g224",
+    "label": "چشم‌های بایونیک",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg387a",
+    "parentId": "gg387",
+    "label": "جایگزینی کامل شبکیه",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg387b",
+    "parentId": "gg387",
+    "label": "اتصال مستقیم به عصب بینایی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg388",
+    "parentId": "g224",
+    "label": "افزایش حافظه کاری",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg388a",
+    "parentId": "gg388",
+    "label": "ضبط و تقویت سیگنال‌های حافظه",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg388b",
+    "parentId": "gg388",
+    "label": "کاربرد در درمان آلزایمر",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg389",
+    "parentId": "g225",
+    "label": "رمزنگاری چندجمله‌ای همگن (HOM)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg389a",
+    "parentId": "gg389",
+    "label": "اجازه محاسبات روی داده‌های رمزنگاری شده",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg389b",
+    "parentId": "gg389",
+    "label": "کاربرد در رایانش محرمانه preserve privacy",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg390",
+    "parentId": "g225",
+    "label": "تحلیل امنیت مبتنی بر شبکه",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg390a",
+    "parentId": "gg390",
+    "label": "مقاومت در برابر حملات LWE",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg390b",
+    "parentId": "gg390",
+    "label": "تحلیل سختی مسائل shortest vector",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg391",
+    "parentId": "g226",
+    "label": "کدهای Goppa",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg391a",
+    "parentId": "gg391",
+    "label": "استفاده در ساختار McEliece اصلی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg391b",
+    "parentId": "gg391",
+    "label": "تحلیل کارایی و پیچیدگی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg392",
+    "parentId": "g226",
+    "label": "کدهای QC-MDPC",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg392a",
+    "parentId": "gg392",
+    "label": "کاهش اندازه کلید عمومی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg392b",
+    "parentId": "gg392",
+    "label": "تحلیل حملات مبتنی بر گالری اطلاعات",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg393",
+    "parentId": "g227",
+    "label": "رمزنگاری مبتنی بر ایزوژنی (Isogeny-based)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg393a",
+    "parentId": "gg393",
+    "label": "الگوریتم SIKE",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg393b",
+    "parentId": "gg393",
+    "label": "تحلیل شکست اخیر و جایگزین‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg394",
+    "parentId": "g227",
+    "label": "رمزنگاری مبتنی بر مشبک (Lattice-based)",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg394a",
+    "parentId": "gg394",
+    "label": "مفاهیم SIS و LWE",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg394b",
+    "parentId": "gg394",
+    "label": "پیوند بین الگوریتم‌های مختلف",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg395",
+    "parentId": "g228",
+    "label": "آموزش و آگاهی‌رسانی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg395a",
+    "parentId": "gg395",
+    "label": "آموزش توسعه‌دهندگان و مدیران سیستم",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg395b",
+    "parentId": "gg395",
+    "label": "ایجاد راهنماها و مستندات",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg396",
+    "parentId": "g228",
+    "label": "مدیریت ریسک و برنامه‌ریزی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg396a",
+    "parentId": "gg396",
+    "label": "شناسایی دارایی‌های حیاتی برای مهاجرت",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg396b",
+    "parentId": "gg396",
+    "label": "ایجاد جدول زمانی برای مهاجرت",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg397",
+    "parentId": "g215",
+    "label": "مدل‌های مولد صوتی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg397a",
+    "parentId": "gg397",
+    "label": "تولید گفتار طبیعی (TTS)",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg397b",
+    "parentId": "gg397",
+    "label": "کلون کردن صدا",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg398",
+    "parentId": "g215",
+    "label": "مدل‌های مولد ویدئویی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg398a",
+    "parentId": "gg398",
+    "label": "تولید ویدئو از متن",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg398b",
+    "parentId": "gg398",
+    "label": "تولید ویدئو از تصویر",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg399",
+    "parentId": "g216",
+    "label": "مدل‌های مولد سه‌بعدی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg399a",
+    "parentId": "gg399",
+    "label": "تولید مدل‌های سه‌بعدی از تصویر",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg399b",
+    "parentId": "gg399",
+    "label": "تولید اشیاء سه‌بعدی از متن",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg400",
+    "parentId": "g216",
+    "label": "مدل‌های مولد مولکولی",
+    "type": "grandchild",
+    "hasChildren": true,
+    "level": 3
+  },
+  {
+    "id": "gg400a",
+    "parentId": "gg400",
+    "label": "طراحی داروهای جدید",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
+  },
+  {
+    "id": "gg400b",
+    "parentId": "gg400",
+    "label": "پیش‌بینی خواص شیمیایی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 4
   }
 ]
