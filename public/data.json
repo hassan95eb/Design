@@ -1,0 +1,1182 @@
+[
+  {
+    "id": "m1",
+    "label": "بخش توسعه نرم‌افزار",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "توسعه و نگهداری نرم‌افزارهای سازمانی",
+      "owner": "رضایی"
+    }
+  },
+  {
+    "id": "c1",
+    "parentId": "m1",
+    "label": "تیم فرانت‌اند",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g1",
+    "parentId": "c1",
+    "label": "توسعه React",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g2",
+    "parentId": "c1",
+    "label": "توسعه Vue.js",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c2",
+    "parentId": "m1",
+    "label": "تیم بک‌اند",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g3",
+    "parentId": "c2",
+    "label": "توسعه Node.js",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g4",
+    "parentId": "c2",
+    "label": "توسعه Python",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m2",
+    "label": "بخش زیرساخت IT",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "مدیریت سرورها و شبکه‌های سازمانی",
+      "owner": "محمدی"
+    }
+  },
+  {
+    "id": "c3",
+    "parentId": "m2",
+    "label": "تیم شبکه",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g5",
+    "parentId": "c3",
+    "label": "مدیریت روترها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g6",
+    "parentId": "c3",
+    "label": "مدیریت سوئیچ‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c4",
+    "parentId": "m2",
+    "label": "تیم سرور",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g7",
+    "parentId": "c4",
+    "label": "سرورهای لینوکس",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g8",
+    "parentId": "c4",
+    "label": "سرورهای ویندوز",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m3",
+    "label": "بخش امنیت IT",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "حفاظت از داده‌ها و زیرساخت‌های سازمانی",
+      "owner": "کریمی"
+    }
+  },
+  {
+    "id": "c5",
+    "parentId": "m3",
+    "label": "تیم امنیت شبکه",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g9",
+    "parentId": "c5",
+    "label": "فایروال‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g10",
+    "parentId": "c5",
+    "label": "سیستم‌های تشخیص نفوذ",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c6",
+    "parentId": "m3",
+    "label": "تیم امنیت داده",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g11",
+    "parentId": "c6",
+    "label": "رمزنگاری داده‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g12",
+    "parentId": "c6",
+    "label": "کنترل دسترسی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m4",
+    "label": "بخش داده و هوش مصنوعی",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "تحلیل داده‌ها و توسعه مدل‌های هوش مصنوعی",
+      "owner": "صادقی"
+    }
+  },
+  {
+    "id": "c7",
+    "parentId": "m4",
+    "label": "تیم تحلیل داده",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g13",
+    "parentId": "c7",
+    "label": "تحلیل داده‌های ساختاریافته",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g14",
+    "parentId": "c7",
+    "label": "تحلیل داده‌های غیرساختاریافته",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c8",
+    "parentId": "m4",
+    "label": "تیم هوش مصنوعی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g15",
+    "parentId": "c8",
+    "label": "یادگیری ماشین",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g16",
+    "parentId": "c8",
+    "label": "یادگیری عمیق",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m5",
+    "label": "بخش پشتیبانی فنی",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "پشتیبانی از کاربران و سیستم‌های سازمانی",
+      "owner": "حسینی"
+    }
+  },
+  {
+    "id": "c9",
+    "parentId": "m5",
+    "label": "تیم پشتیبانی داخلی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g17",
+    "parentId": "c9",
+    "label": "پشتیبانی نرم‌افزاری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g18",
+    "parentId": "c9",
+    "label": "پشتیبانی سخت‌افزاری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c10",
+    "parentId": "m5",
+    "label": "تیم پشتیبانی مشتریان",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g19",
+    "parentId": "c10",
+    "label": "پشتیبانی تلفنی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g20",
+    "parentId": "c10",
+    "label": "پشتیبانی آنلاین",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m6",
+    "label": "بخش مدیریت پروژه",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "برنامه‌ریزی و مدیریت پروژه‌های IT",
+      "owner": "موسوی"
+    }
+  },
+  {
+    "id": "c11",
+    "parentId": "m6",
+    "label": "تیم مدیریت پروژه‌های نرم‌افزاری",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g21",
+    "parentId": "c11",
+    "label": "پروژه‌های وب",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g22",
+    "parentId": "c11",
+    "label": "پروژه‌های موبایل",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c12",
+    "parentId": "m6",
+    "label": "تیم مدیریت پروژه‌های زیرساختی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g23",
+    "parentId": "c12",
+    "label": "ارتقاء سرورها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g24",
+    "parentId": "c12",
+    "label": "مهاجرت به ابر",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m7",
+    "label": "بخش تست نرم‌افزار",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "تضمین کیفیت نرم‌افزارهای تولیدی",
+      "owner": "نصیری"
+    }
+  },
+  {
+    "id": "c13",
+    "parentId": "m7",
+    "label": "تیم تست دستی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g25",
+    "parentId": "c13",
+    "label": "تست عملکرد",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g26",
+    "parentId": "c13",
+    "label": "تست رابط کاربری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c14",
+    "parentId": "m7",
+    "label": "تیم تست خودکار",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g27",
+    "parentId": "c14",
+    "label": "تست واحد",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g28",
+    "parentId": "c14",
+    "label": "تست یکپارچه‌سازی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m8",
+    "label": "بخش تحقیق و توسعه",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "تحقیق و توسعه فناوری‌های نوین",
+      "owner": "هاشمی"
+    }
+  },
+  {
+    "id": "c15",
+    "parentId": "m8",
+    "label": "تیم تحقیق فناوری‌های نوین",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g29",
+    "parentId": "c15",
+    "label": "تحقیق بلاکچین",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g30",
+    "parentId": "c15",
+    "label": "تحقیق اینترنت اشیاء",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c16",
+    "parentId": "m8",
+    "label": "تیم توسعه پروتوتایپ",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g31",
+    "parentId": "c16",
+    "label": "پروتوتایپ اپلیکیشن‌های موبایل",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g32",
+    "parentId": "c16",
+    "label": "پروتوتایپ اپلیکیشن‌های وب",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m9",
+    "label": "بخش DevOps",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "یکپارچه‌سازی توسعه و عملیات",
+      "owner": "قاسمی"
+    }
+  },
+  {
+    "id": "c17",
+    "parentId": "m9",
+    "label": "تیم CI/CD",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g33",
+    "parentId": "c17",
+    "label": "مدیریت پایتون‌های Jenkins",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g34",
+    "parentId": "c17",
+    "label": "مدیریت پایتون‌های GitLab CI",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c18",
+    "parentId": "m9",
+    "label": "تیم کانتینرسازی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g35",
+    "parentId": "c18",
+    "label": "مدیریت داکر",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g36",
+    "parentId": "c18",
+    "label": "مدیریت کوبرنتیز",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m10",
+    "label": "بخش تجربه کاربری",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "طراحی و بهبود تجربه کاربری محصولات",
+      "owner": "اکبری"
+    }
+  },
+  {
+    "id": "c19",
+    "parentId": "m10",
+    "label": "تیم طراحی رابط کاربری",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g37",
+    "parentId": "c19",
+    "label": "طراحی رابط کاربری وب",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g38",
+    "parentId": "c19",
+    "label": "طراحی رابط کاربری موبایل",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c20",
+    "parentId": "m10",
+    "label": "تیم تحقیق کاربری",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g39",
+    "parentId": "c20",
+    "label": "مصاحبه با کاربران",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g40",
+    "parentId": "c20",
+    "label": "تحلیل رفتار کاربران",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m11",
+    "label": "بخش مدیریت پایگاه داده",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "مدیریت و بهینه‌سازی پایگاه‌های داده سازمان",
+      "owner": "صالحی"
+    }
+  },
+  {
+    "id": "c21",
+    "parentId": "m11",
+    "label": "تیم پایگاه داده‌های رابطه‌ای",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g41",
+    "parentId": "c21",
+    "label": "مدیریت MySQL",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g42",
+    "parentId": "c21",
+    "label": "مدیریت PostgreSQL",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c22",
+    "parentId": "m11",
+    "label": "تیم پایگاه داده‌های NoSQL",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g43",
+    "parentId": "c22",
+    "label": "مدیریت MongoDB",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g44",
+    "parentId": "c22",
+    "label": "مدیریت Redis",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m12",
+    "label": "بخش توسعه موبایل",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "توسعه اپلیکیشن‌های موبایل",
+      "owner": "امیری"
+    }
+  },
+  {
+    "id": "c23",
+    "parentId": "m12",
+    "label": "تیم توسعه اندروید",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g45",
+    "parentId": "c23",
+    "label": "توسعه Kotlin",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g46",
+    "parentId": "c23",
+    "label": "توسعه Java",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c24",
+    "parentId": "m12",
+    "label": "تیم توسعه iOS",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g47",
+    "parentId": "c24",
+    "label": "توسعه Swift",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g48",
+    "parentId": "c24",
+    "label": "توسعه React Native",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m13",
+    "label": "بخش آموزش IT",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "آموزش کارکنان در زمینه فناوری اطلاعات",
+      "owner": "رحیمی"
+    }
+  },
+  {
+    "id": "c25",
+    "parentId": "m13",
+    "label": "تیم آموزش نرم‌افزار",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g49",
+    "parentId": "c25",
+    "label": "آموزش مایکروسافت آفیس",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g50",
+    "parentId": "c25",
+    "label": "آموزش نرم‌افزارهای تخصصی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c26",
+    "parentId": "m13",
+    "label": "تیم آموزش فنی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g51",
+    "parentId": "c26",
+    "label": "آموزش برنامه‌نویسی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g52",
+    "parentId": "c26",
+    "label": "آموزش شبکه",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m14",
+    "label": "بخش استراتژی IT",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "تعیین استراتژی‌های بلندمدت فناوری اطلاعات",
+      "owner": "سلطانی"
+    }
+  },
+  {
+    "id": "c27",
+    "parentId": "m14",
+    "label": "تیم تحلیل بازار",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g53",
+    "parentId": "c27",
+    "label": "تحلیل رقبا",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g54",
+    "parentId": "c27",
+    "label": "تحلیل روندهای فناوری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c28",
+    "parentId": "m14",
+    "label": "تیم برنامه‌ریزی استراتژیک",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g55",
+    "parentId": "c28",
+    "label": "برنامه‌ریزی سه ساله",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g56",
+    "parentId": "c28",
+    "label": "برنامه‌ریزی پنج ساله",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m15",
+    "label": "بخش مدیریت خدمات IT",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "مدیریت خدمات فناوری اطلاعات سازمان",
+      "owner": "شریفی"
+    }
+  },
+  {
+    "id": "c29",
+    "parentId": "m15",
+    "label": "تیم مدیریت سرویس‌های داخلی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g57",
+    "parentId": "c29",
+    "label": "مدیریت ایمیل",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g58",
+    "parentId": "c29",
+    "label": "مدیریت دسترسی به شبکه",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c30",
+    "parentId": "m15",
+    "label": "تیم مدیریت سرویس‌های ابری",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g59",
+    "parentId": "c30",
+    "label": "مدیریت AWS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g60",
+    "parentId": "c30",
+    "label": "مدیریت Azure",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m16",
+    "label": "بخش توسعه بازی",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "توسعه بازی‌های دیجیتال",
+      "owner": "ابراهیمی"
+    }
+  },
+  {
+    "id": "c31",
+    "parentId": "m16",
+    "label": "تیم طراحی بازی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g61",
+    "parentId": "c31",
+    "label": "طراحی گیم‌پلی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g62",
+    "parentId": "c31",
+    "label": "طراحی داستان بازی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c32",
+    "parentId": "m16",
+    "label": "تیم برنامه‌نویسی بازی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g63",
+    "parentId": "c32",
+    "label": "برنامه‌نویسی Unity",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g64",
+    "parentId": "c32",
+    "label": "برنامه‌نویسی Unreal Engine",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m17",
+    "label": "بخش مدیریت دانش",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "مدیریت دانش فنی و مستندات",
+      "owner": "کاظمی"
+    }
+  },
+  {
+    "id": "c33",
+    "parentId": "m17",
+    "label": "تیم مستندات فنی",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g65",
+    "parentId": "c33",
+    "label": "مستندات API",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g66",
+    "parentId": "c33",
+    "label": "مستندات زیرساخت",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c34",
+    "parentId": "m17",
+    "label": "تیم پایگاه دانش",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g67",
+    "parentId": "c34",
+    "label": "پایگاه دانش فنی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g68",
+    "parentId": "c34",
+    "label": "پایگاه دانش کاربری",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m18",
+    "label": "بخش توسعه وب",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "توسعه وب‌سایت‌ها و اپلیکیشن‌های تحت وب",
+      "owner": "جعفری"
+    }
+  },
+  {
+    "id": "c35",
+    "parentId": "m18",
+    "label": "تیم توسعه فرانت‌اند",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g69",
+    "parentId": "c35",
+    "label": "توسعه HTML/CSS",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g70",
+    "parentId": "c35",
+    "label": "توسعه JavaScript",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c36",
+    "parentId": "m18",
+    "label": "تیم توسعه بک‌اند",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g71",
+    "parentId": "c36",
+    "label": "توسعه PHP",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g72",
+    "parentId": "c36",
+    "label": "توسعه Ruby",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m19",
+    "label": "بخش مدیریت کیفیت",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "تضمین کیفیت محصولات و خدمات IT",
+      "owner": "نوروزی"
+    }
+  },
+  {
+    "id": "c37",
+    "parentId": "m19",
+    "label": "تیم ارزیابی کیفیت",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g73",
+    "parentId": "c37",
+    "label": "ارزیابی کیفیت نرم‌افزار",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g74",
+    "parentId": "c37",
+    "label": "ارزیابی کیفیت سخت‌افزار",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c38",
+    "parentId": "m19",
+    "label": "تیم بهبود فرآیندها",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g75",
+    "parentId": "c38",
+    "label": "بهبود فرآیندهای توسعه",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g76",
+    "parentId": "c38",
+    "label": "بهبود فرآیندهای پشتیبانی",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "m20",
+    "label": "بخش مدیریت دارایی‌های IT",
+    "type": "main",
+    "hasChildren": true,
+    "level": 0,
+    "details": {
+      "description": "مدیریت دارایی‌های سخت‌افزاری و نرم‌افزاری",
+      "owner": "زاهدی"
+    }
+  },
+  {
+    "id": "c39",
+    "parentId": "m20",
+    "label": "تیم مدیریت سخت‌افزار",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g77",
+    "parentId": "c39",
+    "label": "مدیریت سرورها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g78",
+    "parentId": "c39",
+    "label": "مدیریت تجهیزات شبکه",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "c40",
+    "parentId": "m20",
+    "label": "تیم مدیریت نرم‌افزار",
+    "type": "child",
+    "hasChildren": true,
+    "level": 1
+  },
+  {
+    "id": "g79",
+    "parentId": "c40",
+    "label": "مدیریت لایسنس‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  },
+  {
+    "id": "g80",
+    "parentId": "c40",
+    "label": "مدیریت اشتراک‌ها",
+    "type": "grandchild",
+    "hasChildren": false,
+    "level": 2
+  }
+]

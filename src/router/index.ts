@@ -11,6 +11,7 @@ import Design9 from "@/Design9.vue";
 import Graph from "@/Graph.vue";
 import Graph2 from "@/Graph2.vue";
 import Graph3 from "@/Graph3.vue";
+import Graph4 from "@/Graph4.vue";
 
 import { createRouter, createWebHistory } from "vue-router";
 
@@ -30,6 +31,7 @@ const router = createRouter({
     { path: "/graph", component: Graph },
     { path: "/graph2", component: Graph2 },
     { path: "/graph3", component: Graph3 },
+    { path: "/graph4", component: Graph4 },
   ],
 });
 

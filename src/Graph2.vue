@@ -358,7 +358,7 @@ onUnmounted(() => {
 <template>
   <div class="graph-container">
     <!-- Stats Panel -->
-    <div class="stats-panel">
+    <div class="stats-panel" style="direction: rtl; font-weight: 700">
       <h3>📊 آمار گراف</h3>
       <p>
         نودهای نمایش داده شده: <strong>{{ stats.visible }}</strong>
@@ -410,7 +410,6 @@ onUnmounted(() => {
   position: relative;
   background: #f8f9fa;
   font-family: "Vazirmatn", sans-serif;
-  direction: rtl;
 }
 
 .sigma-container {
@@ -460,13 +459,8 @@ onUnmounted(() => {
   align-items: center;
   gap: 8px;
   margin: 8px 0;
+  padding: 2px;
   font-size: 13px;
-}
-
-.color-box {
-  width: 16px;
-  height: 16px;
-  border-radius: 3px;
 }
 
 .instructions {
@@ -480,8 +474,10 @@ onUnmounted(() => {
 .instructions p {
   margin: 5px 0;
 }
-
-.tooltip {
+.sigma-labels {
+  color: red !important;
+}
+/* .tooltip {
   position: absolute;
   background: rgba(0, 0, 0, 0.85);
   color: white;
@@ -493,8 +489,8 @@ onUnmounted(() => {
   white-space: nowrap;
   transform: translateX(-50%);
   direction: rtl;
-}
-
+} */
+/* 
 .tooltip::after {
   content: "";
   position: absolute;
@@ -503,5 +499,5 @@ onUnmounted(() => {
   transform: translateX(-50%);
   border: 6px solid transparent;
   border-top-color: rgba(0, 0, 0, 0.85);
-}
+} */
 </style>

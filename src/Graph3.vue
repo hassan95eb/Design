@@ -68,6 +68,7 @@ onMounted(async () => {
       width,
       height,
       data: graphData,
+      behaviors: ["drag-canvas", "zoom-canvas", "drag-element"],
       layout: {
         type: "force", // فقط برای چیدمان اولیه
         preventOverlap: true,
