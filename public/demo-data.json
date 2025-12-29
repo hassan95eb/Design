@@ -1,634 +1,613 @@
-{
-  "nodes": [
-    {
-      "id": "m1",
-      "label": "هوش مصنوعی",
-      "type": "main",
-      "hasChildren": true
-    },
-    {
-      "id": "m2",
-      "label": "امنیت سایبری",
-      "type": "main",
-      "hasChildren": true
-    },
-    {
-      "id": "m3",
-      "label": "داده‌کاوی",
-      "type": "main",
-      "hasChildren": true
-    },
-    {
-      "id": "m4",
-      "label": "شبکه‌های عصبی",
-      "type": "main",
-      "hasChildren": true
-    },
-    {
-      "id": "m5",
-      "label": "یادگیری ماشین",
-      "type": "main",
-      "hasChildren": true
-    },
-
-    {
-      "id": "m1-c1",
-      "label": "یادگیری عمیق",
-      "parentId": "m1",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m1-c2",
-      "label": "پردازش زبان طبیعی",
-      "parentId": "m1",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m1-c3",
-      "label": "بینایی ماشین",
-      "parentId": "m1",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m1-c4",
-      "label": "رباتیک",
-      "parentId": "m1",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m1-c5",
-      "label": "سیستم‌های توصیه‌گر",
-      "parentId": "m1",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m1-c6",
-      "label": "یادگیری تقویتی",
-      "parentId": "m1",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m1-c7",
-      "label": "شبکه‌های مولد",
-      "parentId": "m1",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m1-c8",
-      "label": "پردازش گفتار",
-      "parentId": "m1",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m1-c9",
-      "label": "تحلیل احساسات",
-      "parentId": "m1",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m1-c10",
-      "label": "مدل‌های زبانی بزرگ",
-      "parentId": "m1",
-      "type": "child",
-      "hasChildren": true
-    },
-
-    {
-      "id": "m2-c1",
-      "label": "رمزگذاری",
-      "parentId": "m2",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m2-c2",
-      "label": "دیواره‌های آتش",
-      "parentId": "m2",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m2-c3",
-      "label": "تهدیدات داخلی",
-      "parentId": "m2",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m2-c4",
-      "label": "امنیت ابری",
-      "parentId": "m2",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m2-c5",
-      "label": "آسیب‌پذیری‌ها",
-      "parentId": "m2",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m2-c6",
-      "label": "هوش مصنوعی در امنیت",
-      "parentId": "m2",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m2-c7",
-      "label": "امنیت IoT",
-      "parentId": "m2",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m2-c8",
-      "label": "تحلیل لاگ",
-      "parentId": "m2",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m2-c9",
-      "label": "واکنش به حوادث",
-      "parentId": "m2",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m2-c10",
-      "label": "امنیت موبایل",
-      "parentId": "m2",
-      "type": "child",
-      "hasChildren": true
-    },
-
-    {
-      "id": "m3-c1",
-      "label": "خوشه‌بندی",
-      "parentId": "m3",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m3-c2",
-      "label": "طبقه‌بندی",
-      "parentId": "m3",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m3-c3",
-      "label": "همبستگی‌یابی",
-      "parentId": "m3",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m3-c4",
-      "label": "پیش‌بینی",
-      "parentId": "m3",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m3-c5",
-      "label": "پاک‌سازی داده",
-      "parentId": "m3",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m3-c6",
-      "label": "تحلیل متن",
-      "parentId": "m3",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m3-c7",
-      "label": "کشف الگو",
-      "parentId": "m3",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m3-c8",
-      "label": "داده‌کاوی وب",
-      "parentId": "m3",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m3-c9",
-      "label": "داده‌کاوی زمانی",
-      "parentId": "m3",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m3-c10",
-      "label": "داده‌کاوی فضایی",
-      "parentId": "m3",
-      "type": "child",
-      "hasChildren": true
-    },
-
-    {
-      "id": "m4-c1",
-      "label": "پرسپترون",
-      "parentId": "m4",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m4-c2",
-      "label": "شبکه‌های عصبی پیچشی",
-      "parentId": "m4",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m4-c3",
-      "label": "شبکه‌های عصبی بازگشتی",
-      "parentId": "m4",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m4-c4",
-      "label": "تبدیل‌های توجه",
-      "parentId": "m4",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m4-c5",
-      "label": "یادگیری انتقالی",
-      "parentId": "m4",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m4-c6",
-      "label": "بهینه‌سازی گرادیان",
-      "parentId": "m4",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m4-c7",
-      "label": "افراط در برازش",
-      "parentId": "m4",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m4-c8",
-      "label": "مبانی ریاضی",
-      "parentId": "m4",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m4-c9",
-      "label": "شبکه‌های عصبی عمیق",
-      "parentId": "m4",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m4-c10",
-      "label": "شبکه‌های مولد رقابتی",
-      "parentId": "m4",
-      "type": "child",
-      "hasChildren": true
-    },
-
-    {
-      "id": "m5-c1",
-      "label": "رگرسیون خطی",
-      "parentId": "m5",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m5-c2",
-      "label": "درخت تصمیم",
-      "parentId": "m5",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m5-c3",
-      "label": "جنگل تصادفی",
-      "parentId": "m5",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m5-c4",
-      "label": "ماشین بردار پشتیبان",
-      "parentId": "m5",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m5-c5",
-      "label": "ناوِ بیز",
-      "parentId": "m5",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m5-c6",
-      "label": "خوشه‌بندی K-Means",
-      "parentId": "m5",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m5-c7",
-      "label": "یادگیری نیمه‌نظارتی",
-      "parentId": "m5",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m5-c8",
-      "label": "یادگیری بدون نظارت",
-      "parentId": "m5",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m5-c9",
-      "label": "ارزیابی مدل",
-      "parentId": "m5",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m5-c10",
-      "label": "انتخاب ویژگی",
-      "parentId": "m5",
-      "type": "child",
-      "hasChildren": true
-    },
-    {
-      "id": "m1-c1-g1",
-      "label": "CNN",
-      "parentId": "m1-c1",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m1-c1-g2",
-      "label": "RNN",
-      "parentId": "m1-c1",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m1-c1-g3",
-      "label": "Transformer",
-      "parentId": "m1-c1",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m1-c2-g1",
-      "label": "BERT",
-      "parentId": "m1-c2",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m1-c2-g2",
-      "label": "GPT",
-      "parentId": "m1-c2",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m1-c3-g1",
-      "label": "OpenCV",
-      "parentId": "m1-c3",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m1-c4-g1",
-      "label": "ROS",
-      "parentId": "m1-c4",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m2-c1-g1",
-      "label": "AES",
-      "parentId": "m2-c1",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m2-c1-g2",
-      "label": "RSA",
-      "parentId": "m2-c1",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m2-c2-g1",
-      "label": "Snort",
-      "parentId": "m2-c2",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m3-c1-g1",
-      "label": "K-Means",
-      "parentId": "m3-c1",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m3-c1-g2",
-      "label": "DBSCAN",
-      "parentId": "m3-c1",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m3-c2-g1",
-      "label": "الگوریتم درخت تصمیم",
-      "parentId": "m3-c2",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m4-c2-g1",
-      "label": "ImageNet",
-      "parentId": "m4-c2",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m4-c3-g1",
-      "label": "LSTM",
-      "parentId": "m4-c3",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m4-c4-g1",
-      "label": "Self-Attention",
-      "parentId": "m4-c4",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m5-c1-g1",
-      "label": "معادله خط رگرسیون",
-      "parentId": "m5-c1",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m5-c2-g1",
-      "label": "انتروپی",
-      "parentId": "m5-c2",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m5-c3-g1",
-      "label": "Bootstrap",
-      "parentId": "m5-c3",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m5-c4-g1",
-      "label": "Kernel Trick",
-      "parentId": "m5-c4",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m1-c5-g1",
-      "label": "فیلتر مشارکتی",
-      "parentId": "m1-c5",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m1-c6-g1",
-      "label": "Q-Learning",
-      "parentId": "m1-c6",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m1-c7-g1",
-      "label": "VAE",
-      "parentId": "m1-c7",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m2-c3-g1",
-      "label": "تحلیل رفتار کاربر",
-      "parentId": "m2-c3",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m2-c4-g1",
-      "label": "IAM",
-      "parentId": "m2-c4",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m3-c3-g1",
-      "label": "Apriori",
-      "parentId": "m3-c3",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m4-c5-g1",
-      "label": "Fine-tuning",
-      "parentId": "m4-c5",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m4-c6-g1",
-      "label": "Adam Optimizer",
-      "parentId": "m4-c6",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m5-c5-g1",
-      "label": "احتمالات شرطی",
-      "parentId": "m5-c5",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m5-c6-g1",
-      "label": "الگوریتم Expectation-Maximization",
-      "parentId": "m5-c6",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m1-c8-g1",
-      "label": "تبدیل موجک",
-      "parentId": "m1-c8",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m1-c9-g1",
-      "label": "Lexicon-based",
-      "parentId": "m1-c9",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m2-c5-g1",
-      "label": "OWASP Top 10",
-      "parentId": "m2-c5",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m3-c4-g1",
-      "label": "سری‌های زمانی",
-      "parentId": "m3-c4",
-      "type": "grandchild",
-      "hasChildren": false
-    },
-    {
-      "id": "m4-c7-g1",
-      "label": "Dropout",
-      "parentId": "m4-c7",
-      "type": "grandchild",
-      "hasChildren": false
-    }
-  ]
-}
+[
+  {
+    "id": "ai",
+    "label": "هوش مصنوعی",
+    "type": "main",
+    "hasChildren": true
+  },
+  {
+    "id": "data-science",
+    "label": "علم داده",
+    "type": "main",
+    "hasChildren": true
+  },
+  {
+    "id": "web-dev",
+    "label": "توسعه وب",
+    "type": "main",
+    "hasChildren": true
+  },
+  {
+    "id": "mobile-dev",
+    "label": "توسعه موبایل",
+    "type": "main",
+    "hasChildren": true
+  },
+  {
+    "id": "devops",
+    "label": "DevOps",
+    "type": "main",
+    "hasChildren": true
+  },
+  {
+    "id": "nlp",
+    "label": "پردازش زبان طبیعی",
+    "type": "child",
+    "parentId": "ai",
+    "hasChildren": true
+  },
+  {
+    "id": "computer-vision",
+    "label": "بینایی کامپیوتر",
+    "type": "child",
+    "parentId": "ai",
+    "hasChildren": true
+  },
+  {
+    "id": "ml",
+    "label": "یادگیری ماشین",
+    "type": "child",
+    "parentId": "ai",
+    "hasChildren": true
+  },
+  {
+    "id": "deep-learning",
+    "label": "یادگیری عمیق",
+    "type": "child",
+    "parentId": "ai",
+    "hasChildren": true
+  },
+  {
+    "id": "robotics",
+    "label": "رباتیک",
+    "type": "child",
+    "parentId": "ai",
+    "hasChildren": true
+  },
+  {
+    "id": "expert-systems",
+    "label": "سیستم‌های خبره",
+    "type": "child",
+    "parentId": "ai",
+    "hasChildren": false
+  },
+  {
+    "id": "reinforcement-learning",
+    "label": "یادگیری تقویتی",
+    "type": "child",
+    "parentId": "ai",
+    "hasChildren": true
+  },
+  {
+    "id": "fuzzy-logic",
+    "label": "منطق فازی",
+    "type": "child",
+    "parentId": "ai",
+    "hasChildren": false
+  },
+  {
+    "id": "neural-networks",
+    "label": "شبکه‌های عصبی",
+    "type": "child",
+    "parentId": "ai",
+    "hasChildren": true
+  },
+  {
+    "id": "genetic-algorithms",
+    "label": "الگوریتم‌های ژنتیک",
+    "type": "child",
+    "parentId": "ai",
+    "hasChildren": false
+  },
+  {
+    "id": "statistics",
+    "label": "آمار",
+    "type": "child",
+    "parentId": "data-science",
+    "hasChildren": true
+  },
+  {
+    "id": "data-mining",
+    "label": "داده‌کاوی",
+    "type": "child",
+    "parentId": "data-science",
+    "hasChildren": true
+  },
+  {
+    "id": "big-data",
+    "label": "کلان داده",
+    "type": "child",
+    "parentId": "data-science",
+    "hasChildren": true
+  },
+  {
+    "id": "data-viz",
+    "label": "بصری‌سازی داده",
+    "type": "child",
+    "parentId": "data-science",
+    "hasChildren": true
+  },
+  {
+    "id": "data-engineering",
+    "label": "مهندسی داده",
+    "type": "child",
+    "parentId": "data-science",
+    "hasChildren": true
+  },
+  {
+    "id": "business-intelligence",
+    "label": "هوش تجاری",
+    "type": "child",
+    "parentId": "data-science",
+    "hasChildren": false
+  },
+  {
+    "id": "predictive-analytics",
+    "label": "تحلیل پیش‌بینی",
+    "type": "child",
+    "parentId": "data-science",
+    "hasChildren": false
+  },
+  {
+    "id": "ab-testing",
+    "label": "تست A/B",
+    "type": "child",
+    "parentId": "data-science",
+    "hasChildren": false
+  },
+  {
+    "id": "time-series",
+    "label": "تحلیل سری زمانی",
+    "type": "child",
+    "parentId": "data-science",
+    "hasChildren": false
+  },
+  {
+    "id": "etl",
+    "label": "ETL",
+    "type": "child",
+    "parentId": "data-science",
+    "hasChildren": false
+  },
+  {
+    "id": "frontend",
+    "label": "فرانت‌اند",
+    "type": "child",
+    "parentId": "web-dev",
+    "hasChildren": true
+  },
+  {
+    "id": "backend",
+    "label": "بک‌اند",
+    "type": "child",
+    "parentId": "web-dev",
+    "hasChildren": true
+  },
+  {
+    "id": "fullstack",
+    "label": "فول‌استک",
+    "type": "child",
+    "parentId": "web-dev",
+    "hasChildren": false
+  },
+  {
+    "id": "web-security",
+    "label": "امنیت وب",
+    "type": "child",
+    "parentId": "web-dev",
+    "hasChildren": true
+  },
+  {
+    "id": "web-performance",
+    "label": "بهینه‌سازی عملکرد",
+    "type": "child",
+    "parentId": "web-dev",
+    "hasChildren": false
+  },
+  {
+    "id": "web-design",
+    "label": "طراحی وب",
+    "type": "child",
+    "parentId": "web-dev",
+    "hasChildren": true
+  },
+  {
+    "id": "cms",
+    "label": "سیستم مدیریت محتوا",
+    "type": "child",
+    "parentId": "web-dev",
+    "hasChildren": false
+  },
+  {
+    "id": "pwa",
+    "label": "اپلیکیشن وب پیشرفته",
+    "type": "child",
+    "parentId": "web-dev",
+    "hasChildren": false
+  },
+  {
+    "id": "seo",
+    "label": "بهینه‌سازی موتور جستجو",
+    "type": "child",
+    "parentId": "web-dev",
+    "hasChildren": false
+  },
+  {
+    "id": "graphql",
+    "label": "GraphQL",
+    "type": "child",
+    "parentId": "web-dev",
+    "hasChildren": false
+  },
+  {
+    "id": "ios",
+    "label": "iOS",
+    "type": "child",
+    "parentId": "mobile-dev",
+    "hasChildren": true
+  },
+  {
+    "id": "android",
+    "label": "Android",
+    "type": "child",
+    "parentId": "mobile-dev",
+    "hasChildren": true
+  },
+  {
+    "id": "cross-platform",
+    "label": "چندپلتفرمی",
+    "type": "child",
+    "parentId": "mobile-dev",
+    "hasChildren": true
+  },
+  {
+    "id": "mobile-ui",
+    "label": "رابط کاربری موبایل",
+    "type": "child",
+    "parentId": "mobile-dev",
+    "hasChildren": false
+  },
+  {
+    "id": "mobile-security",
+    "label": "امنیت موبایل",
+    "type": "child",
+    "parentId": "mobile-dev",
+    "hasChildren": false
+  },
+  {
+    "id": "mobile-testing",
+    "label": "تست اپلیکیشن موبایل",
+    "type": "child",
+    "parentId": "mobile-dev",
+    "hasChildren": false
+  },
+  {
+    "id": "push-notifications",
+    "label": "اعلان‌های فشاری",
+    "type": "child",
+    "parentId": "mobile-dev",
+    "hasChildren": false
+  },
+  {
+    "id": "mobile-analytics",
+    "label": "آنالیتیکس موبایل",
+    "type": "child",
+    "parentId": "mobile-dev",
+    "hasChildren": false
+  },
+  {
+    "id": "app-store-optimization",
+    "label": "بهینه‌سازی فروشگاه اپ",
+    "type": "child",
+    "parentId": "mobile-dev",
+    "hasChildren": false
+  },
+  {
+    "id": "offline-first",
+    "label": "آفلاین اولیه",
+    "type": "child",
+    "parentId": "mobile-dev",
+    "hasChildren": false
+  },
+  {
+    "id": "ci-cd",
+    "label": "CI/CD",
+    "type": "child",
+    "parentId": "devops",
+    "hasChildren": true
+  },
+  {
+    "id": "containerization",
+    "label": "کانتینرسازی",
+    "type": "child",
+    "parentId": "devops",
+    "hasChildren": true
+  },
+  {
+    "id": "orchestration",
+    "label": "هماهنگ‌سازی",
+    "type": "child",
+    "parentId": "devops",
+    "hasChildren": true
+  },
+  {
+    "id": "monitoring",
+    "label": "نظارت و مانیتورینگ",
+    "type": "child",
+    "parentId": "devops",
+    "hasChildren": false
+  },
+  {
+    "id": "infrastructure-as-code",
+    "label": "زیرساخت به صورت کد",
+    "type": "child",
+    "parentId": "devops",
+    "hasChildren": false
+  },
+  {
+    "id": "cloud-computing",
+    "label": "رایانش ابری",
+    "type": "child",
+    "parentId": "devops",
+    "hasChildren": true
+  },
+  {
+    "id": "configuration-management",
+    "label": "مدیریت پیکربندی",
+    "type": "child",
+    "parentId": "devops",
+    "hasChildren": false
+  },
+  {
+    "id": "logging",
+    "label": "ثبت رویدادها",
+    "type": "child",
+    "parentId": "devops",
+    "hasChildren": false
+  },
+  {
+    "id": "security-devops",
+    "label": "DevSecOps",
+    "type": "child",
+    "parentId": "devops",
+    "hasChildren": false
+  },
+  {
+    "id": "load-balancing",
+    "label": "توزیع بار",
+    "type": "child",
+    "parentId": "devops",
+    "hasChildren": false
+  },
+  {
+    "id": "bert",
+    "label": "BERT",
+    "type": "grandchild",
+    "parentId": "nlp",
+    "hasChildren": false
+  },
+  {
+    "id": "gpt",
+    "label": "GPT",
+    "type": "grandchild",
+    "parentId": "nlp",
+    "hasChildren": false
+  },
+  {
+    "id": "transformers",
+    "label": "Transformers",
+    "type": "grandchild",
+    "parentId": "nlp",
+    "hasChildren": false
+  },
+  {
+    "id": "sentiment-analysis",
+    "label": "تحلیل احساسات",
+    "type": "grandchild",
+    "parentId": "nlp",
+    "hasChildren": false
+  },
+  {
+    "id": "named-entity-recognition",
+    "label": "تشخیص موجودیت",
+    "type": "grandchild",
+    "parentId": "nlp",
+    "hasChildren": false
+  },
+  {
+    "id": "object-detection",
+    "label": "تشخیص شیء",
+    "type": "grandchild",
+    "parentId": "computer-vision",
+    "hasChildren": false
+  },
+  {
+    "id": "image-segmentation",
+    "label": "تقسیم‌بندی تصویر",
+    "type": "grandchild",
+    "parentId": "computer-vision",
+    "hasChildren": false
+  },
+  {
+    "id": "face-recognition",
+    "label": "تشخیص چهره",
+    "type": "grandchild",
+    "parentId": "computer-vision",
+    "hasChildren": false
+  },
+  {
+    "id": "ocr",
+    "label": "تشخیص نوشتار",
+    "type": "grandchild",
+    "parentId": "computer-vision",
+    "hasChildren": false
+  },
+  {
+    "id": "supervised-learning",
+    "label": "یادگیری نظارت‌شده",
+    "type": "grandchild",
+    "parentId": "ml",
+    "hasChildren": false
+  },
+  {
+    "id": "unsupervised-learning",
+    "label": "یادگیری بدون نظارت",
+    "type": "grandchild",
+    "parentId": "ml",
+    "hasChildren": false
+  },
+  {
+    "id": "semi-supervised",
+    "label": "یادگیری نیمه‌نظارتی",
+    "type": "grandchild",
+    "parentId": "ml",
+    "hasChildren": false
+  },
+  {
+    "id": "cnn",
+    "label": "شبکه‌های کانولوشنی",
+    "type": "grandchild",
+    "parentId": "deep-learning",
+    "hasChildren": false
+  },
+  {
+    "id": "rnn",
+    "label": "شبکه‌های بازگشتی",
+    "type": "grandchild",
+    "parentId": "deep-learning",
+    "hasChildren": false
+  },
+  {
+    "id": "gan",
+    "label": "شبکه‌های مولد",
+    "type": "grandchild",
+    "parentId": "deep-learning",
+    "hasChildren": false
+  },
+  {
+    "id": "q-learning",
+    "label": "Q-Learning",
+    "type": "grandchild",
+    "parentId": "reinforcement-learning",
+    "hasChildren": false
+  },
+  {
+    "id": "policy-gradient",
+    "label": "شیب سیاست",
+    "type": "grandchild",
+    "parentId": "reinforcement-learning",
+    "hasChildren": false
+  },
+  {
+    "id": "perceptron",
+    "label": "پرسپترون",
+    "type": "grandchild",
+    "parentId": "neural-networks",
+    "hasChildren": false
+  },
+  {
+    "id": "lstm",
+    "label": "LSTM",
+    "type": "grandchild",
+    "parentId": "neural-networks",
+    "hasChildren": false
+  },
+  {
+    "id": "regression",
+    "label": "رگرسیون",
+    "type": "grandchild",
+    "parentId": "statistics",
+    "hasChildren": false
+  },
+  {
+    "id": "hypothesis-testing",
+    "label": "آزمون فرضیه",
+    "type": "grandchild",
+    "parentId": "statistics",
+    "hasChildren": false
+  },
+  {
+    "id": "clustering",
+    "label": "خوشه‌بندی",
+    "type": "grandchild",
+    "parentId": "data-mining",
+    "hasChildren": false
+  },
+  {
+    "id": "association-rules",
+    "label": "قوانین انجمنی",
+    "type": "grandchild",
+    "parentId": "data-mining",
+    "hasChildren": false
+  },
+  {
+    "id": "hadoop",
+    "label": "Hadoop",
+    "type": "grandchild",
+    "parentId": "big-data",
+    "hasChildren": false
+  },
+  {
+    "id": "spark",
+    "label": "Apache Spark",
+    "type": "grandchild",
+    "parentId": "big-data",
+    "hasChildren": false
+  },
+  {
+    "id": "tableau",
+    "label": "Tableau",
+    "type": "grandchild",
+    "parentId": "data-viz",
+    "hasChildren": false
+  },
+  {
+    "id": "d3js",
+    "label": "D3.js",
+    "type": "grandchild",
+    "parentId": "data-viz",
+    "hasChildren": false
+  },
+  {
+    "id": "react",
+    "label": "React",
+    "type": "grandchild",
+    "parentId": "frontend",
+    "hasChildren": false
+  },
+  {
+    "id": "vue",
+    "label": "Vue.js",
+    "type": "grandchild",
+    "parentId": "frontend",
+    "hasChildren": false
+  },
+  {
+    "id": "angular",
+    "label": "Angular",
+    "type": "grandchild",
+    "parentId": "frontend",
+    "hasChildren": false
+  },
+  {
+    "id": "nodejs",
+    "label": "Node.js",
+    "type": "grandchild",
+    "parentId": "backend",
+    "hasChildren": false
+  },
+  {
+    "id": "django",
+    "label": "Django",
+    "type": "grandchild",
+    "parentId": "backend",
+    "hasChildren": false
+  },
+  {
+    "id": "flask",
+    "label": "Flask",
+    "type": "grandchild",
+    "parentId": "backend",
+    "hasChildren": false
+  }
+]
