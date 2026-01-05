@@ -12,9 +12,6 @@
       <datalist id="suggestions" ref="searchSuggestions"></datalist>
     </div>
     <div class="controls">
-      <button @click="toggleLayout" :class="{ active: isLayoutRunning }">
-        {{ isLayoutRunning ? "توقف چیدمان" : "شروع چیدمان" }}
-      </button>
       <button @click="resetCamera">بازنشانی دوربین</button>
     </div>
     <div ref="container" class="sigma-container"></div>
@@ -101,16 +98,6 @@ function setHoveredNode(node) {
   }
 
   renderer.refresh({ skipIndexation: true });
-}
-
-function toggleLayout() {
-  if (isLayoutRunning.value) {
-    layout.stop();
-    isLayoutRunning.value = false;
-  } else {
-    layout.start();
-    isLayoutRunning.value = true;
-  }
 }
 
 function resetCamera() {
@@ -204,57 +191,6 @@ onMounted(async () => {
 
   renderer.on("leaveNode", () => {
     setHoveredNode(undefined);
-  });
-
-  // Node reducer with zoom-based visibility
-  renderer.setSetting("nodeReducer", (node, data) => {
-    const res = { ...data };
-
-    // If more than threshold, hide distant nodes based on zoom
-    if (graph.order > NODES_THRESHOLD) {
-      const camera = renderer.getCamera();
-      const ratio = camera.ratio;
-
-      const nodeDisplayData = renderer.getNodeDisplayData(node);
-      const cameraState = camera.getState();
-
-      if (nodeDisplayData) {
-        const dx = nodeDisplayData.x - cameraState.x;
-        const dy = nodeDisplayData.y - cameraState.y;
-        const distance = Math.sqrt(dx * dx + dy * dy);
-
-        const visibilityThreshold = 500 * ratio;
-
-        if (distance > visibilityThreshold) {
-          res.hidden = true;
-          return res;
-        }
-      }
-    }
-
-    // Grey out non-neighbors when hovering
-    if (
-      state.hoveredNeighbors &&
-      !state.hoveredNeighbors.has(node) &&
-      state.hoveredNode !== node
-    ) {
-      res.label = "";
-      res.color = "#f6f6f6";
-    }
-
-    // Highlight selected node
-    if (state.selectedNode === node) {
-      res.highlighted = true;
-    } else if (state.suggestions) {
-      if (state.suggestions.has(node)) {
-        res.forceLabel = true;
-      } else {
-        res.label = "";
-        res.color = "#f6f6f6";
-      }
-    }
-
-    return res;
   });
 
   // Edge reducer
