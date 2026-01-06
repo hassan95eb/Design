@@ -1,0 +1,57 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "attributes": {
+        "label": "Main",
+        "x": 0,
+        "y": 0,
+        "size": 30,
+        "type": "pictogram",
+        "image": "./home-button.png"
+      }
+    },
+    {
+      "id": "2",
+      "attributes": {
+        "label": "Node 2",
+        "x": 1,
+        "y": 1,
+        "size": 15,
+        "color": "red",
+        "type": "pictogram",
+        "image": "./home-button.png"
+      }
+    },
+    {
+      "id": "3",
+      "attributes": {
+        "label": "Node 3",
+        "x": 4,
+        "y": 2,
+        "size": 15,
+        "color": "green",
+        "type": "pictogram",
+        "image": "./home-button.png"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "attributes": {
+        "size": 5,
+        "color": "purple"
+      }
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "attributes": {
+        "size": 5,
+        "color": "purple"
+      }
+    }
+  ]
+}

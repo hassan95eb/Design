@@ -7,19 +7,53 @@
 import Graph from "graphology";
 import { Sigma } from "sigma";
 import { onMounted, ref } from "vue";
+// import { NodeImageProgram, NodePictogramProgram } from "@sigma/node-image";
+// import HomePng from "./home-button.png";
 
 const graph = new Graph();
 const container = ref(null);
-const graphFunc = () => {
-  graph.addNode("1", { label: "Node 1", x: 0, y: 0, size: 30, color: "blue" });
-  graph.addNode("2", { label: "Node 2", x: 1, y: 1, size: 10, color: "red" });
-  graph.addNode("3", { label: "Node 3", x: 4, y: 2, size: 10, color: "green" });
-  graph.addEdge("1", "2", { size: 5, color: "purple" });
-  graph.addEdge("1", "3", { size: 5, color: "purple" });
+
+const graphFunc = (data) => {
+  graph.clear();
+
+  if (data.nodes) {
+    data.nodes.forEach((node) => {
+      graph.addNode(node.id, node.attributes);
+    });
+  }
+
+  // Add edges from data
+  if (data.edges) {
+    data.edges.forEach((edge) => {
+      graph.addEdge(edge.source, edge.target, edge.attributes);
+    });
+  }
 };
-onMounted(() => {
-  graphFunc();
+
+const sigmaFunction = () => {
+  // Clear any existing sigma instance if needed
+  if (container.value.firstChild) {
+    container.value.innerHTML = "";
+  }
+
   const sigmaInstance = new Sigma(graph, container.value);
+};
+// nodeProgramClasses: {
+//       image: NodeImageProgram,
+//       pictogram: NodePictogramProgram,
+//     },
+//     defaultNodeType: "circle",
+
+onMounted(() => {
+  fetch("/test.json")
+    .then((response) => response.json())
+    .then((data) => {
+      graphFunc(data);
+      sigmaFunction();
+    })
+    .catch((error) =>
+      console.error("Error loading default graph data:", error)
+    );
 });
 </script>
 
